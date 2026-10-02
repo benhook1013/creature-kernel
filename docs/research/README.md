@@ -9,6 +9,7 @@ hypotheses, references, and research context.
 ## Documents
 
 - [Open questions](open-questions.md)
+- [Proposed direction: anatomy-driven creature generation using Blender](blender-construction-direction.md) — a review-ready, unaccepted direction hypothesis; no implementation or runway change is authorized.
 - [First host runtime evaluation](first-host-runtime-evaluation.md) — the
   2026-08-25 official-source comparison of Godot 4.7.2, Unity 6.3 LTS, Unreal
   Engine 5.8, and Bevy 0.19, plus a 2026-09-04 follow-up covering the completed
