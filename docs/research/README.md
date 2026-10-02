@@ -12,6 +12,7 @@ hypotheses, references, and research context.
 - [Proposed direction: anatomy-driven creature generation using Blender](blender-construction-direction.md) — a review-ready, unaccepted direction hypothesis; no implementation or runway change is authorized.
 - [Blender direction review 01](blender-construction-direction-review-01.md) — independent Sol-high anatomical and generative feasibility critique of Revision 1.
 - [Blender direction review 02](blender-construction-direction-review-02.md) — independent Sol-high integration, scope, and tooling critique of Revision 1.
+- [Proposed Blender trial: parallel execution plan](blender-construction-trial-plan.md) — a bounded, unapproved execution plan responding to the two independent critiques; it does not resume the paused Main Worker or authorize the trial.
 - [First host runtime evaluation](first-host-runtime-evaluation.md) — the
   2026-08-25 official-source comparison of Godot 4.7.2, Unity 6.3 LTS, Unreal
   Engine 5.8, and Bevy 0.19, plus a 2026-09-04 follow-up covering the completed
