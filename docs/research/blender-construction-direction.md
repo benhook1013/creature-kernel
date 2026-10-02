@@ -152,7 +152,18 @@ adoption, portability, and any dependency lock-in require the relevant decision
 process and Ben's approval. See the [execution model](../architecture/execution-model.md#creature-compilation)
 and [decision-record process](../decisions/README.md).
 
-Recommended adversarial level: **Double** — if critique proceeds, use two fresh
-independent Sol-medium passes with distinct lenses: anatomical and generative
-quality feasibility; integration, scope, and tooling trade-offs. These passes
-are proposed, not launched, and no review has occurred.
+Recommended adversarial level: **Double** — anatomical and generative quality
+feasibility; integration, scope, and tooling trade-offs.
+
+## Review record
+
+At Ben's explicit request, two fresh independent GPT-6.1 Sol reviewers at
+`high` assessed Revision 1 at commit
+`650ad756360a03a489edcb426cbeae723680e86d` on 2026-10-02:
+[anatomical and generative feasibility](blender-construction-direction-review-01.md)
+and [integration, scope, and tooling](blender-construction-direction-review-02.md).
+Both recommend **Accept-for-trial**, subject to their scoped trial-design and
+adoption findings. Neither executed Blender or verified model capabilities.
+This records completed critique, not Ben's acceptance or authorization to run
+the prototype. The reviewed proposal remains Revision 1; the Main Worker
+remains paused.
