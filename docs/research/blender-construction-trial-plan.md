@@ -1,13 +1,14 @@
 # Proposed Blender trial: parallel execution plan
 
 Status: Proposed execution plan; Ben's approval and resume instruction pending
-Revision: 1
-Date: 2026-10-02
+Revision: 2
+Date: 2026-10-04
 
 This plan turns the reviewed [Blender construction direction](blender-construction-direction.md)
 and its [anatomical review](blender-construction-direction-review-01.md) and
 [integration review](blender-construction-direction-review-02.md) into a
-plan for two or three active execution agents. It is planning only:
+launch plan for one Main Worker and three available bounded subagent slots.
+It is planning only:
 it does not accept the product direction, authorize a trial, change the
 recorded Active runway, or resume the paused Main Worker. On an authorized
 resume, the lead records a short trial timebox within Ben's agreed scope. The
@@ -16,16 +17,22 @@ and [pause handover](../project/current-handover.md) remain the live checks.
 
 ## Proposed execution shape
 
-Treat “two or three” as execution agents, excluding the Overseer. Keep one
-existing Astra Main Worker as anatomy and integration lead, with up to two
-bounded Sol 6.1 workers on demanding geometry or visual tasks; use Luna for
-mechanical setup and routine checks. This routing is provisional and must be
-checked against the delegation workflow and capacity at resume. It predicts no
-throughput. Use two active lanes whenever a third cannot consume settled
-inputs. Do not create three persistent chats or a standing team.
+Use Sol 6.1 by default for the Main Worker and Overseer, consistent with this
+usage-conscious side project. The three subagent slots available to each
+persistent chat remain available; use any or all when independent work warrants
+it, without quotas or permanent staffing. Route routine setup, tooling, and
+checks to Luna, and demanding geometry, proof, or visual work to Sol 6.1.
+Astra is an optional, scoped escalation for consequential anatomy or
+representation problems, not a required reviewer at every checkpoint. Check
+capacity and the delegation workflow at resume; this routing predicts no
+throughput. The lanes below are optional work partitions; no subagent is
+required when independent work does not warrant one. Do not proliferate
+persistent chats or create a standing team.
 
-The Main Worker owns one integrated generator and all changes to shared source
-and Blender scenes. The Overseer prioritizes work and reviews consequential
+The Main Worker owns the integrated generator and shared Blender scene.
+Subagents may implement assigned modules and tooling in disjoint files or
+isolated snapshots, with separate processes and output paths; Main integrates
+their changes. The Overseer prioritizes work and reviews consequential
 images, evidence, and architecture implications; it does not duplicate worker
 investigations. Before parallel work, the lead pins a small experimental input
 and output handoff: landmarks, units, rest axes, morphology controls and ranges,
@@ -40,22 +47,25 @@ question as soon as those inputs are clear, before the first body is finished.
 | Lane | Initial assignment | Later assignment and boundary |
 | --- | --- | --- |
 | A — Main / integration lead | Pin recipe and dependencies; build the shared construction method, human baseline, and first complete coarse body. | Integrate all source and scene changes; build upright anthropomorphic context and repair shared systemic issues. |
-| B — proof and controls | From settled inputs, exercise structure-only and fullness-only counterfactuals, shared source-to-rig data, morphology variants, skin/region mapping, and export evidence. | Return reproducible results and focused diffs; rerun only affected checks after integrated fixes. |
-| C — bounded geometry / visual | Scout one difficult shoulder/hip construction or topology question using the pinned landmarks and controls; return a module or recommendation, not a competing body builder. | Once the first body exists, independently critique anatomy and deformation against identified references; recommend reusable corrections, not per-body mesh edits. |
+| B — proof and controls | From settled inputs, build the variant harness and exercise structure-only and fullness-only counterfactuals, shared source-to-rig data, morphology variants, and skin/region mapping. | Return reproducible evidence and focused implementation diffs; rerun only affected checks after integrated fixes. |
+| C — demanding geometry / visual | Scout one difficult shoulder/hip construction or topology question using the pinned landmarks and controls; return a recommendation or bounded module, not a competing body builder. | Once the first body exists, independently critique anatomy and deformation against identified references; recommend reusable corrections, not per-body repairs. |
+| D — routine tooling / reruns | Prepare headless tooling in assigned files and rerun the pinned recipe against settled inputs, reporting reproducible outputs and failures. | After bindings stabilize, produce thin-export evidence from isolated inputs; return focused diffs and results for Main Worker integration, without editing the shared live `.blend` file. |
 
-Give workers disjoint source files or snapshots, separate `.blend` files,
-output paths, and processes. Only the lead edits the shared scene or integrates
-source. Never edit one live Blender file concurrently. Use headless builds and
-renders to avoid unexpected desktop windows. Scope commands to the candidate
-and requested evidence. Escalate difficult 3D judgment to bounded Astra advice
-only when it can materially help.
+Give subagents disjoint writable files or isolated snapshots, separate `.blend`
+files, output paths, and processes. Keep one writer per source file and let Main
+integrate shared-scene changes. Never edit one live Blender file concurrently.
+Use headless builds and renders to avoid unexpected desktop windows. Scope
+commands to the candidate and
+requested evidence. Escalate consequential anatomy or representation questions
+to Astra only when scoped advice can materially help.
 
 ## Milestones and stop points
 
 1. **Get an integrated body early.** Produce one shared-recipe human with a
    coarse whole-body silhouette and connected limbs before polishing any one
-   region. B and C develop against the settled handoff in parallel, then consume
-   actual body outputs as they become available.
+   region. B, C, and D may develop against the settled handoff in parallel when
+   independent work warrants it, then consume actual body outputs as they
+   become available.
 
 2. **Prove the recipe across both contexts.** Build human and upright
    anthropomorphic baselines, then width-only, fullness-only, limb-length-only,
@@ -80,7 +90,7 @@ only when it can materially help.
    trial. This checkpoint is evidence for Ben's appraisal, not an adoption
    decision.
 
-4. **Test a thin export after bindings stabilize.** B can own an inspectable
+4. **Test a thin export after bindings stabilize.** D can own an inspectable
    export of one mesh, joints, weights, regions/source identifiers, and any
    pose-correction data needed to explain one demonstrated pose outside live
    Blender evaluation. This is not a game-engine or full-runtime project. If it
