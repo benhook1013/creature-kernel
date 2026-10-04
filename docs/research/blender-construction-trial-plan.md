@@ -1,7 +1,7 @@
 # Proposed Blender trial: parallel execution plan
 
 Status: Proposed execution plan; Ben's approval and resume instruction pending
-Revision: 2
+Revision: 3
 Date: 2026-10-04
 
 This plan turns the reviewed [Blender construction direction](blender-construction-direction.md)
@@ -29,6 +29,13 @@ throughput. The lanes below are optional work partitions; no subagent is
 required when independent work does not warrant one. Do not proliferate
 persistent chats or create a standing team.
 
+Proposed compute default: keep all three agent slots usable for independent
+reasoning, while initially serializing actual Blender build and render
+processes because hardware is shared with Ben's main-project threads, separate
+from token or model budget. Start previews with two CPU threads and modest mesh,
+image, and sampling sizes; increase only when evidence needs it. Headless runs
+avoid interface overhead, but geometry and rendering still consume compute.
+
 The Main Worker owns the integrated generator and shared Blender scene.
 Subagents may implement assigned modules and tooling in disjoint files or
 isolated snapshots, with separate processes and output paths; Main integrates
@@ -49,7 +56,7 @@ question as soon as those inputs are clear, before the first body is finished.
 | A — Main / integration lead | Pin recipe and dependencies; build the shared construction method, human baseline, and first complete coarse body. | Integrate all source and scene changes; build upright anthropomorphic context and repair shared systemic issues. |
 | B — proof and controls | From settled inputs, build the variant harness and exercise structure-only and fullness-only counterfactuals, shared source-to-rig data, morphology variants, and skin/region mapping. | Return reproducible evidence and focused implementation diffs; rerun only affected checks after integrated fixes. |
 | C — demanding geometry / visual | Scout one difficult shoulder/hip construction or topology question using the pinned landmarks and controls; return a recommendation or bounded module, not a competing body builder. | Once the first body exists, independently critique anatomy and deformation against identified references; recommend reusable corrections, not per-body repairs. |
-| D — routine tooling / reruns | Prepare headless tooling in assigned files and rerun the pinned recipe against settled inputs, reporting reproducible outputs and failures. | After bindings stabilize, produce thin-export evidence from isolated inputs; return focused diffs and results for Main Worker integration, without editing the shared live `.blend` file. |
+| D — routine tooling / reruns | Prepare headless tooling in assigned files, lightly schedule Blender processes serially at first, and rerun the pinned recipe against settled inputs, reporting reproducible outputs and failures. | After bindings stabilize, produce thin-export evidence from isolated inputs; return focused diffs and results for Main Worker integration, without editing the shared live `.blend` file. Scheduling is task-local; add no permanent monitoring or infrastructure. |
 
 Give subagents disjoint writable files or isolated snapshots, separate `.blend`
 files, output paths, and processes. Keep one writer per source file and let Main
@@ -57,7 +64,8 @@ integrate shared-scene changes. Never edit one live Blender file concurrently.
 Use headless builds and renders to avoid unexpected desktop windows. Scope
 commands to the candidate and
 requested evidence. Escalate consequential anatomy or representation questions
-to Astra only when scoped advice can materially help.
+to Astra only when scoped advice can materially help. Do not change global WSL
+settings to manage compute use.
 
 ## Milestones and stop points
 
