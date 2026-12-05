@@ -1,0 +1,16 @@
+{
+  "schema": "creature-kernel.blender-construction-trial.variants.v1",
+  "status": "proposed experiment inputs; not a product contract",
+  "variants": [
+    {"id": "baseline-human", "context": "human", "controls": {"width": 1.0, "length": 1.0, "fullness": 1.0}},
+    {"id": "width-high-human", "context": "human", "controls": {"width": 1.1, "length": 1.0, "fullness": 1.0}},
+    {"id": "length-high-human", "context": "human", "controls": {"width": 1.0, "length": 1.06, "fullness": 1.0}},
+    {"id": "fullness-high-human", "context": "human", "controls": {"width": 1.0, "length": 1.0, "fullness": 1.15}},
+    {"id": "combined-human", "context": "human", "controls": {"width": 0.9, "length": 1.06, "fullness": 1.15}},
+    {"id": "baseline-anthro", "context": "anthro", "controls": {"width": 1.0, "length": 1.0, "fullness": 1.0}},
+    {"id": "width-high-anthro", "context": "anthro", "controls": {"width": 1.1, "length": 1.0, "fullness": 1.0}},
+    {"id": "length-high-anthro", "context": "anthro", "controls": {"width": 1.0, "length": 1.06, "fullness": 1.0}},
+    {"id": "fullness-high-anthro", "context": "anthro", "controls": {"width": 1.0, "length": 1.0, "fullness": 1.15}},
+    {"id": "combined-anthro", "context": "anthro", "controls": {"width": 0.9, "length": 1.06, "fullness": 1.15}}
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "id": "coupled-cover-candidate-003-rest-wip",
+  "title": "Coupled cover \u2014 final rest comparison (candidate rejected)",
+  "description": "Native-image comparison of the frame envelope and rejected candidate 003 in both contexts, with exposed-mass and mass-through-skin diagnostics.",
+  "instructions": "Compare matching baseline-rest views across method and context groups. Mass and transparent-skin panels are diagnostics. This session records evidence only; no selection is requested.",
+  "groups": [
+    {
+      "id": "c003-human-frame",
+      "title": "Human \u2014 frozen frame comparator",
+      "description": "Frozen frame-envelope comparator, rendered in the same baseline-rest view method.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "c003-h-frame-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/frame-baseline-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "c003-h-frame-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/frame-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-h-frame-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/frame-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-h-frame-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/frame-baseline-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c003-human-cover",
+      "title": "Human \u2014 candidate-003 covering skin (quality rejected; mechanical checks passed)",
+      "description": "Candidate 003 was rejected by Root because clear overall form gain was not demonstrated. The candidate\u2019s mechanical checks passed; diagnostic limits are recorded in the receipt.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "c003-h-cover-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/anatomy-baseline-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "c003-h-cover-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/anatomy-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-h-cover-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/anatomy-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-h-cover-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/anatomy-baseline-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        },
+        {
+          "id": "c003-h-cover-masses-side",
+          "title": "Exposed masses \u2014 side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/masses-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:masses-side",
+            "context": "human",
+            "diagnostic": "exposed_mass_geometry",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-h-cover-masses-rear",
+          "title": "Exposed masses \u2014 rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/masses-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:masses-rear",
+            "context": "human",
+            "diagnostic": "exposed_mass_geometry",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-h-cover-mass-through-skin-side",
+          "title": "Mass through skin \u2014 side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/mass-through-skin-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:mass-through-skin-side",
+            "context": "human",
+            "diagnostic": "transparent_skin_mass_relationship",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-h-cover-mass-through-skin-rear",
+          "title": "Mass through skin \u2014 rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/human/baseline/blender-output/mass-through-skin-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:mass-through-skin-rear",
+            "context": "human",
+            "diagnostic": "transparent_skin_mass_relationship",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c003-anthro-frame",
+      "title": "Upright anthro \u2014 frozen frame comparator",
+      "description": "Frozen frame-envelope comparator, rendered in the same baseline-rest view method.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "c003-a-frame-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/frame-baseline-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:front",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "c003-a-frame-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/frame-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:side",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-a-frame-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/frame-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:rear",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-a-frame-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/frame-baseline-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:threequarter",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "frame",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c003-anthro-cover",
+      "title": "Upright anthro \u2014 candidate-003 covering skin (quality rejected; mechanical checks passed)",
+      "description": "Candidate 003 was rejected by Root because clear overall form gain was not demonstrated. The candidate\u2019s mechanical checks passed; diagnostic limits are recorded in the receipt.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "c003-a-cover-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/anatomy-baseline-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:front",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "c003-a-cover-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/anatomy-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:side",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-a-cover-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/anatomy-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:rear",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-a-cover-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/anatomy-baseline-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "baseline-rest:threequarter",
+            "context": "anthro",
+            "diagnostic": "native_view",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        },
+        {
+          "id": "c003-a-cover-masses-side",
+          "title": "Exposed masses \u2014 side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/masses-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:masses-side",
+            "context": "anthro",
+            "diagnostic": "exposed_mass_geometry",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-a-cover-masses-rear",
+          "title": "Exposed masses \u2014 rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/masses-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:masses-rear",
+            "context": "anthro",
+            "diagnostic": "exposed_mass_geometry",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "c003-a-cover-mass-through-skin-side",
+          "title": "Mass through skin \u2014 side",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/mass-through-skin-baseline-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:mass-through-skin-side",
+            "context": "anthro",
+            "diagnostic": "transparent_skin_mass_relationship",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "c003-a-cover-mass-through-skin-rear",
+          "title": "Mass through skin \u2014 rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/anthro/baseline/blender-output/mass-through-skin-baseline-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "quality_rejected_mechanical_pass",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/candidate003/rest/checks.json",
+            "comparison_key": "diagnostic:mass-through-skin-rear",
+            "context": "anthro",
+            "diagnostic": "transparent_skin_mass_relationship",
+            "method": "cover",
+            "pose": "baseline_rest",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        }
+      ]
+    }
+  ]
+}

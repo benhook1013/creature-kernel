@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "independent-body-form-reference-20261005",
+  "title": "Independent body-form reference — comparison with current generated bodies",
+  "description": "Twelve native four-view images in three separate provenance groups. The independent authored Blender body is an external form reference, not a generated result or a progress stage.",
+  "instructions": "Compare only the visible form in the fixed views. Keep different pose, proportions, and head terminals in mind. No numeric score or technology decision is requested; Root owns the appraisal and follow-up.",
+  "groups": [
+    {
+      "id": "reference-base-001",
+      "title": "Independent authored human body reference",
+      "description": "Temporary external form control from Blender Human Base Meshes v1.4.1. This is not generated progress or a production template. Root found it a stronger coarse form target in the captured views; it is not finished production anatomy.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "reference-base-001-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/reference-base-001/renders/HumanReference_01_GEO-body_male_realistic-front.png",
+          "description": "Front static rest view; group role: independent-external-form-reference.",
+          "metadata": {
+            "comparison_key": "static-rest:front",
+            "view": "front",
+            "context": "independent-external-human-reference",
+            "method": "static-rest:external-reference",
+            "candidate_status": "reference-control",
+            "candidate": "reference-base-001",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/source-002/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "177bf4aa94987ed709d25bfa36f8c97e4c5776f8f4238f94f5713e7f4f70f866",
+            "image_bytes": 677341,
+            "image_sha256": "e7874d6a0f90ca98b253def1c3498d8978226959f97dd9a86de40356f82ec831"
+          }
+        },
+        {
+          "id": "reference-base-001-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/reference-base-001/renders/HumanReference_01_GEO-body_male_realistic-side.png",
+          "description": "Side static rest view; group role: independent-external-form-reference.",
+          "metadata": {
+            "comparison_key": "static-rest:side",
+            "view": "side",
+            "context": "independent-external-human-reference",
+            "method": "static-rest:external-reference",
+            "candidate_status": "reference-control",
+            "candidate": "reference-base-001",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/source-002/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "177bf4aa94987ed709d25bfa36f8c97e4c5776f8f4238f94f5713e7f4f70f866",
+            "image_bytes": 654457,
+            "image_sha256": "8b66d4c128e4337ad481577c4bc7c78f0f9982bffb6335009d1f894281e74f37"
+          }
+        },
+        {
+          "id": "reference-base-001-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/reference-base-001/renders/HumanReference_01_GEO-body_male_realistic-rear.png",
+          "description": "Rear static rest view; group role: independent-external-form-reference.",
+          "metadata": {
+            "comparison_key": "static-rest:rear",
+            "view": "rear",
+            "context": "independent-external-human-reference",
+            "method": "static-rest:external-reference",
+            "candidate_status": "reference-control",
+            "candidate": "reference-base-001",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/source-002/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "177bf4aa94987ed709d25bfa36f8c97e4c5776f8f4238f94f5713e7f4f70f866",
+            "image_bytes": 669424,
+            "image_sha256": "6a485e4a58cd424f2f22ec474f1334092b5d58046d6f3cfe03b7ffefdffa23a3"
+          }
+        },
+        {
+          "id": "reference-base-001-threequarter",
+          "title": "Three-Quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/reference-base-001/renders/HumanReference_01_GEO-body_male_realistic-threequarter.png",
+          "description": "Three-Quarter static rest view; group role: independent-external-form-reference.",
+          "metadata": {
+            "comparison_key": "static-rest:threequarter",
+            "view": "threequarter",
+            "context": "independent-external-human-reference",
+            "method": "static-rest:external-reference",
+            "candidate_status": "reference-control",
+            "candidate": "reference-base-001",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/source-002/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "177bf4aa94987ed709d25bfa36f8c97e4c5776f8f4238f94f5713e7f4f70f866",
+            "image_bytes": 676832,
+            "image_sha256": "1769df46a7af755474b5c0c0c9cace90ab5a2e2e5726d6945024a4bab19670a0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "current-frame-003",
+      "title": "Current native frame-envelope reference",
+      "description": "Frozen frame-envelope human comparator from direct-surface candidate 003. This is the retained native comparison reference, not a separate quality claim.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "current-frame-003-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-front.png",
+          "description": "Front static rest view; group role: native-frame-comparator.",
+          "metadata": {
+            "comparison_key": "static-rest:front",
+            "view": "front",
+            "context": "human",
+            "method": "static-rest:frame",
+            "candidate_status": "frozen-frame-reference",
+            "candidate": "current-frame-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 662434,
+            "image_sha256": "b29248265b479e70c22ad4ba96d1699d91b2bf3fb37686c6e6a1089914a5c7e2"
+          }
+        },
+        {
+          "id": "current-frame-003-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-side.png",
+          "description": "Side static rest view; group role: native-frame-comparator.",
+          "metadata": {
+            "comparison_key": "static-rest:side",
+            "view": "side",
+            "context": "human",
+            "method": "static-rest:frame",
+            "candidate_status": "frozen-frame-reference",
+            "candidate": "current-frame-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 642079,
+            "image_sha256": "beb513112ce565fb73fab8c4d4961b7879476d72a424f83bdcc4875370450f33"
+          }
+        },
+        {
+          "id": "current-frame-003-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-rear.png",
+          "description": "Rear static rest view; group role: native-frame-comparator.",
+          "metadata": {
+            "comparison_key": "static-rest:rear",
+            "view": "rear",
+            "context": "human",
+            "method": "static-rest:frame",
+            "candidate_status": "frozen-frame-reference",
+            "candidate": "current-frame-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 662482,
+            "image_sha256": "ba2048ba4f612baa72cee093b25412035b6dcdbed50abc3e280c045196bab892"
+          }
+        },
+        {
+          "id": "current-frame-003-threequarter",
+          "title": "Three-Quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-threequarter.png",
+          "description": "Three-Quarter static rest view; group role: native-frame-comparator.",
+          "metadata": {
+            "comparison_key": "static-rest:threequarter",
+            "view": "threequarter",
+            "context": "human",
+            "method": "static-rest:frame",
+            "candidate_status": "frozen-frame-reference",
+            "candidate": "current-frame-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 660434,
+            "image_sha256": "e59bafac7040f9a9a1ad0de4b702a6bd1f77c5e46e23170270bb1abcd8710e21"
+          }
+        }
+      ]
+    },
+    {
+      "id": "direct-surface-003",
+      "title": "Direct-surface candidate 003",
+      "description": "Final coordinate-only authored cage candidate. Root, Sol, and Astra found no clear overall form gain; it was not retained. This group is not generated progress.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-surface-003-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-front.png",
+          "description": "Front static rest view; group role: authored-human-candidate.",
+          "metadata": {
+            "comparison_key": "static-rest:front",
+            "view": "front",
+            "context": "human",
+            "method": "static-rest:direct-surface",
+            "candidate_status": "rejected-not-retained-no-clear-overall-form-gain",
+            "candidate": "direct-surface-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 654022,
+            "image_sha256": "ff4b1094782ecc4a260a2256674779980d0c00d737453ffe1503491bfc5ede0f"
+          }
+        },
+        {
+          "id": "direct-surface-003-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-side.png",
+          "description": "Side static rest view; group role: authored-human-candidate.",
+          "metadata": {
+            "comparison_key": "static-rest:side",
+            "view": "side",
+            "context": "human",
+            "method": "static-rest:direct-surface",
+            "candidate_status": "rejected-not-retained-no-clear-overall-form-gain",
+            "candidate": "direct-surface-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 636966,
+            "image_sha256": "f442fb622207500563d8bf5963703d4bcb1b60b3f20e4d4d063b59f254e2ff30"
+          }
+        },
+        {
+          "id": "direct-surface-003-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-rear.png",
+          "description": "Rear static rest view; group role: authored-human-candidate.",
+          "metadata": {
+            "comparison_key": "static-rest:rear",
+            "view": "rear",
+            "context": "human",
+            "method": "static-rest:direct-surface",
+            "candidate_status": "rejected-not-retained-no-clear-overall-form-gain",
+            "candidate": "direct-surface-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 652664,
+            "image_sha256": "c464d6aa343b94eff0418b21ab2c18ecefe9780e8d1f9210ec7effd5abeaca3b"
+          }
+        },
+        {
+          "id": "direct-surface-003-threequarter",
+          "title": "Three-Quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-threequarter.png",
+          "description": "Three-Quarter static rest view; group role: authored-human-candidate.",
+          "metadata": {
+            "comparison_key": "static-rest:threequarter",
+            "view": "threequarter",
+            "context": "human",
+            "method": "static-rest:direct-surface",
+            "candidate_status": "rejected-not-retained-no-clear-overall-form-gain",
+            "candidate": "direct-surface-003",
+            "resolution": "720x960",
+            "capture_basis": "same fixed cameras, clay treatment, and image resolution; poses, proportions, and head terminals are not exactly matched across sources",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "source_snapshot_sha256": "e2f44ad664e52549f155185052969f01db4da21b80cf21098ba47541954e6a29",
+            "image_bytes": 652275,
+            "image_sha256": "6eb1cd0e91ba17812aab6f4f08974b8d785bfbc628645fd707536999e25166f7"
+          }
+        }
+      ]
+    }
+  ]
+}

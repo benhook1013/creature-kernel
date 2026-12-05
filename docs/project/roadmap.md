@@ -5,6 +5,11 @@ Status: Provisional planning baseline
 This roadmap defines outcomes rather than dates. Movement between stages depends
 on evidence and accepted decisions.
 
+These are proposed long-term outcomes, not the current execution plan. Current
+experimental work is described in the [Blender construction direction](../research/blender-construction-direction.md)
+and the [Active runway](status.md#active-runway); the runway's pause governs
+whether any work proceeds. The roadmap outcomes below remain unchanged.
+
 ## Stage 0: Govern the unknowns
 
 Exit outcomes:

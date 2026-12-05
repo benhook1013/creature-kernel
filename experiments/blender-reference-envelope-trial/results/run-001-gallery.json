@@ -1,0 +1,1039 @@
+{
+  "schema_version": 1,
+  "id": "reference-envelope-run-001",
+  "title": "Reference-derived envelope diagnostic — run 001",
+  "description": "WIP 48-image diagnostic pack from the exact frozen run. Images use matched fixed cameras. Differences across cases combine context transport, envelope input and/or pose changes; this is not an isolated-factor performance comparison.",
+  "instructions": "Browse matching cage or decoded-skin views across cases. Treat visual observations as limited to the exact captured artifacts and the study limits below.",
+  "subject_context": {
+    "authored_summary": {
+      "text": "The images show a frozen human-reference-derived coarse cage and decoded reference skin, in human and lower-body upright-anthro control cases. The anthro context applies only lower-body recipe deltas; upper-body, pelvis, chest, tail and other recipe fields remain fixed or unapplied. This is not a complete animal anatomy model or native creature output.",
+      "unknowns": [
+        "The views do not establish anatomy, tissue containment, collision, injectivity, support, production quality, or results outside these exact captures."
+      ]
+    },
+    "provenance": {
+      "experiment": "experiments/blender-reference-envelope-trial",
+      "run_id": "run-001",
+      "approval_digest": "daa6ba7b99a01bb2168bb44d09124d2c593a50fa351661dcc6c9703ca796e1a5",
+      "source_manifest_sha256": "8b12ce31c50967c04d4f1ff5b4ccdb62432169afec2836e74d74577a2536623b",
+      "input_manifest_sha256": "7d4456d84a934fd54a5490d5ae709a13bb56e237fc61f2f258e1bcf5b08a665d",
+      "artifact_manifest_sha256": "dee079562c1cc4efbd096d38a803162f800597efe9d1a3a92082e04e254e140a",
+      "blender_version": "5.2.2 LTS",
+      "image_resolution_px": [
+        720,
+        960
+      ],
+      "gallery_state": "nonblocking WIP preview"
+    }
+  },
+  "groups": [
+    {
+      "id": "human-baseline",
+      "title": "Human — baseline",
+      "description": "Case parameters: thigh length ×1.00; posterior-depth control 0.00; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-baseline-cage-front",
+          "title": "cage — front",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-cage-front.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-front",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "front",
+            "sha256": "fbcdea2ce98a887684c7c3c65bd072d120887c840e8c953bf27ae7492215874d",
+            "bytes": 675506,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "a096efe744c0fbbad33a90aaa2b0df5ae2ac96d02ab24a71e55721557cbb74c9",
+            "bytes": 654868,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "2b5068749c4c7b655e287188a57a0f2fcfae05343bdfe6c7a078e541772e5896",
+            "bytes": 670010,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-cage-threequarter",
+          "title": "cage — threequarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-cage-threequarter.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-threequarter",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "threequarter",
+            "sha256": "31e016ad91f85720a04c6c1c885e86ab321e70f9a7d63aa62b0e995d1d2e421c",
+            "bytes": 675930,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-decoded-skin-front",
+          "title": "decoded skin — front",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-decoded-skin-front.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-front",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "front",
+            "sha256": "33dfb2a4aa21d2de7e04dca2753c271499ec526ad2d1b3c96c8e05c2847f8bb9",
+            "bytes": 677291,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "f205ab719019de5f29cd321ad1673826e1b7acaa265c4ddde8ccbcd5eef5a9f6",
+            "bytes": 654761,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "69466eb27f533d825f39000d3674947f30adcdc746f147bb7173943b78778e90",
+            "bytes": 669283,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-baseline-decoded-skin-threequarter",
+          "title": "decoded skin — threequarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-baseline/human-baseline-decoded-skin-threequarter.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-threequarter",
+            "case_id": "human-baseline",
+            "context": "human",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "threequarter",
+            "sha256": "6570b3a65c1dcddd37a89527f21f1c68c93b9cfbad673e89a9a5c1dfe5914e86",
+            "bytes": 676935,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-thigh-length",
+      "title": "Human — 10% thigh-length input",
+      "description": "Case parameters: thigh length ×1.10; posterior-depth control 0.00; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-thigh-length-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-thigh-length/human-thigh-length-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "human-thigh-length",
+            "context": "human",
+            "case_kind": "thigh-length",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "fe1fea5f27678c7d917ba15a1fc739fbd573f41d249887d329ca1ec92fa14a53",
+            "bytes": 654754,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-thigh-length-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-thigh-length/human-thigh-length-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "human-thigh-length",
+            "context": "human",
+            "case_kind": "thigh-length",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "1563cbe67a618e82024b6ed7fc8e4f522020b7e77838446b00fa343fe2a57e1b",
+            "bytes": 670577,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-thigh-length-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-thigh-length/human-thigh-length-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "human-thigh-length",
+            "context": "human",
+            "case_kind": "thigh-length",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "57337af2c8b36df80274e1c86aa5bc9c94ffeaeccb98b8541824e3d48e771e4a",
+            "bytes": 654770,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-thigh-length-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-thigh-length/human-thigh-length-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "human-thigh-length",
+            "context": "human",
+            "case_kind": "thigh-length",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "8b97812fdfbb1a7e9c1eb838fb7bf80e4952324fa577535e54ae594909122302",
+            "bytes": 669791,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-posterior-depth",
+      "title": "Human — 20% posterior-depth input",
+      "description": "Case parameters: thigh length ×1.00; posterior-depth control 0.20; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-posterior-depth-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-posterior-depth/human-posterior-depth-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "human-posterior-depth",
+            "context": "human",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "fe3ee093516cb0bcac57da3400ab5db72fc43ebeecbc9893aef819b203c7f976",
+            "bytes": 655758,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-posterior-depth-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-posterior-depth/human-posterior-depth-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "human-posterior-depth",
+            "context": "human",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "1c38a1d15dc997f7a7d4d66d66258f3fd34ca95ed08164046d3b04a6c15ef79f",
+            "bytes": 669800,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-posterior-depth-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-posterior-depth/human-posterior-depth-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "human-posterior-depth",
+            "context": "human",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "31fffd9965069d1d3c50708879dbd0b9b5ceb30524cb81100c3b5d252d064739",
+            "bytes": 655071,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-posterior-depth-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-posterior-depth/human-posterior-depth-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "human-posterior-depth",
+            "context": "human",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "d54301cdef88523b7a63f7a26ef2ae74c0f900ddc06f43baf9ce592980a1c393",
+            "bytes": 669583,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-hip-flexion",
+      "title": "Human — 20° bilateral hip-flexion input",
+      "description": "Case parameters: thigh length ×1.00; posterior-depth control 0.00; bilateral hip flexion 20°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-hip-flexion-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-hip-flexion/human-hip-flexion-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "human-hip-flexion",
+            "context": "human",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "dc58df8ecc9c9bc0a315b1da759797a421109ae6303814051591ae27e8ed9886",
+            "bytes": 656896,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-hip-flexion-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-hip-flexion/human-hip-flexion-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "human-hip-flexion",
+            "context": "human",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "2be78b0d2cecdc04b1170a2d9b17ea07c068049cc5f653c9b8078ccd4a2f47ad",
+            "bytes": 668840,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-hip-flexion-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-hip-flexion/human-hip-flexion-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "human-hip-flexion",
+            "context": "human",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "c718904271510aaa41b464ef99cebf45187d9b1ffd5339e91e365c5b545dfc05",
+            "bytes": 656871,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-hip-flexion-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-hip-flexion/human-hip-flexion-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "human-hip-flexion",
+            "context": "human",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "09e1748ecf0ec2a4ac1d4d82c05e978b2b314172fb9a8409a31296bdd52bdcfd",
+            "bytes": 668188,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "human-combined",
+      "title": "Human — combined 10% thigh-length, 20% posterior-depth and 20° hip-flexion inputs",
+      "description": "Case parameters: thigh length ×1.10; posterior-depth control 0.20; bilateral hip flexion 20°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-combined-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-combined/human-combined-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "human-combined",
+            "context": "human",
+            "case_kind": "combined",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "5305068b8d998dea1c913376be169e8016116ea36394e1c5286bf6ac4e1e3f27",
+            "bytes": 657876,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-combined-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-combined/human-combined-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "human-combined",
+            "context": "human",
+            "case_kind": "combined",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "f92881b08fa8b897816fba7b9132f54da7ccfe363fbe55fcc7b7c0b3c72c7530",
+            "bytes": 669943,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-combined-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-combined/human-combined-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "human-combined",
+            "context": "human",
+            "case_kind": "combined",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "e29f841e53789105fa3b164917bfc1d9f6a76a9135ea48dfce1ccf544522f62f",
+            "bytes": 657460,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "human-combined-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/human-combined/human-combined-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "human-combined",
+            "context": "human",
+            "case_kind": "combined",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "de7ae58ca29fd911f022407334bedbe74a40520cb296f78ca940e035e4a47e90",
+            "bytes": 670068,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthro-lower-body-baseline",
+      "title": "Lower-body upright-anthro control — baseline",
+      "description": "All other recipe fields remain fixed or unapplied in the lower-body upright-anthro control. Case parameters: thigh length ×1.00; posterior-depth control 0.00; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "anthro-lower-body-baseline-cage-front",
+          "title": "cage — front",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-cage-front.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-front",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "front",
+            "sha256": "98aaacb3b9408bddd284309d1b06178cbbadb1a588d115047595bd55b54e24df",
+            "bytes": 676784,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "664091aeece9515bf070200c1eacaf0d8adb9f143ac27353b408aada2f878e10",
+            "bytes": 658687,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "32929381c49852407773e013685610bcd7635e9197281955d02d1923f3b5297f",
+            "bytes": 671690,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-cage-threequarter",
+          "title": "cage — threequarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-cage-threequarter.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-threequarter",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "cage",
+            "view": "threequarter",
+            "sha256": "ce596c49edc42766ac75f9f3ea6214aaabd84490e1d9b2b6c3540dab8b3db45b",
+            "bytes": 680698,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-decoded-skin-front",
+          "title": "decoded skin — front",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-decoded-skin-front.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-front",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "front",
+            "sha256": "9575c08f4ff63c7c70fbcd45ef846c5147adbc6ea079316ffa96f57b83a45f55",
+            "bytes": 678535,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "68306bcbce01ec81c268f0e1d6a8cbfafbfa55faffe26970fa1e5ceb04a5a462",
+            "bytes": 658133,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "bc84e651d41b5ce0b225cd1d099a74c8a0a36bc21f2a0d050275b7b97dbad41e",
+            "bytes": 671228,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-baseline-decoded-skin-threequarter",
+          "title": "decoded skin — threequarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-baseline/anthro-lower-body-baseline-decoded-skin-threequarter.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-threequarter",
+            "case_id": "anthro-lower-body-baseline",
+            "context": "anthro-lower-body",
+            "case_kind": "baseline",
+            "artifact_kind": "decoded-skin",
+            "view": "threequarter",
+            "sha256": "bea0739aea5678bc3f5667d817835cc37ace2f075eb67b39beb807949985fdf9",
+            "bytes": 682136,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthro-lower-body-thigh-length",
+      "title": "Lower-body upright-anthro control — 10% thigh-length input",
+      "description": "All other recipe fields remain fixed or unapplied in the lower-body upright-anthro control. Case parameters: thigh length ×1.10; posterior-depth control 0.00; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "anthro-lower-body-thigh-length-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-thigh-length/anthro-lower-body-thigh-length-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "anthro-lower-body-thigh-length",
+            "context": "anthro-lower-body",
+            "case_kind": "thigh-length",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "204dbc09792b6bfbb16eab3ddb570ae124f2b4ca2d75f09163bbef944925edcf",
+            "bytes": 659279,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-thigh-length-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-thigh-length/anthro-lower-body-thigh-length-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "anthro-lower-body-thigh-length",
+            "context": "anthro-lower-body",
+            "case_kind": "thigh-length",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "f438a72f8e27c89bc5cb2bc1716d9b48a90828cd1c142cb0298f4321ba5213b7",
+            "bytes": 671846,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-thigh-length-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-thigh-length/anthro-lower-body-thigh-length-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "anthro-lower-body-thigh-length",
+            "context": "anthro-lower-body",
+            "case_kind": "thigh-length",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "524aed8ab04c74fb687953f6a1553cc747804c1b8b5892df976d4d129345b88f",
+            "bytes": 657914,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-thigh-length-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-thigh-length/anthro-lower-body-thigh-length-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "anthro-lower-body-thigh-length",
+            "context": "anthro-lower-body",
+            "case_kind": "thigh-length",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "046778a9d7617aa75d037cea955ecf3ed14edff1e88a3558a0ce518ade087f80",
+            "bytes": 671216,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthro-lower-body-posterior-depth",
+      "title": "Lower-body upright-anthro control — 20% posterior-depth input",
+      "description": "All other recipe fields remain fixed or unapplied in the lower-body upright-anthro control. Case parameters: thigh length ×1.00; posterior-depth control 0.20; bilateral hip flexion 0°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "anthro-lower-body-posterior-depth-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-posterior-depth/anthro-lower-body-posterior-depth-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "anthro-lower-body-posterior-depth",
+            "context": "anthro-lower-body",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "d72de4d982991f40860ca397aa62c1d41735455f5f1d4bb3dae0af75e23acd5c",
+            "bytes": 659710,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-posterior-depth-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-posterior-depth/anthro-lower-body-posterior-depth-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "anthro-lower-body-posterior-depth",
+            "context": "anthro-lower-body",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "1fbb9a4cb865b65d6fb431ba8771eadbb804ff5c6c29f86c699574eaf5b302cb",
+            "bytes": 671749,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-posterior-depth-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-posterior-depth/anthro-lower-body-posterior-depth-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "anthro-lower-body-posterior-depth",
+            "context": "anthro-lower-body",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "c5943c51ef8f3350f368b7c28860d562c6b2d4371f7ea9f04fe469ee935cf7be",
+            "bytes": 658744,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        },
+        {
+          "id": "anthro-lower-body-posterior-depth-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-posterior-depth/anthro-lower-body-posterior-depth-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "anthro-lower-body-posterior-depth",
+            "context": "anthro-lower-body",
+            "case_kind": "posterior-depth",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "cf0cf55546405e26558af1692ecc4650b5da409b43eb62e18c52c49e0806c887",
+            "bytes": 670807,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthro-lower-body-hip-flexion",
+      "title": "Lower-body upright-anthro control — 20° bilateral hip-flexion input",
+      "description": "All other recipe fields remain fixed or unapplied in the lower-body upright-anthro control. Case parameters: thigh length ×1.00; posterior-depth control 0.00; bilateral hip flexion 20°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "anthro-lower-body-hip-flexion-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-hip-flexion/anthro-lower-body-hip-flexion-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "anthro-lower-body-hip-flexion",
+            "context": "anthro-lower-body",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "9a653272e4e78ea1fcbc22b1754bb85da58c54d7415ecb2f5b55011b26e36ef8",
+            "bytes": 657661,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-hip-flexion-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-hip-flexion/anthro-lower-body-hip-flexion-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "anthro-lower-body-hip-flexion",
+            "context": "anthro-lower-body",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "9337226f7ca5839583fda00ca21fa4474fde8520ddb5b5eac53f79171a6029b1",
+            "bytes": 669588,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-hip-flexion-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-hip-flexion/anthro-lower-body-hip-flexion-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "anthro-lower-body-hip-flexion",
+            "context": "anthro-lower-body",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "6e00a5e65d69fce62a1c8733d0479fe0dff4c9579ca10b5b039571f999fd24ca",
+            "bytes": 656893,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-hip-flexion-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-hip-flexion/anthro-lower-body-hip-flexion-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "anthro-lower-body-hip-flexion",
+            "context": "anthro-lower-body",
+            "case_kind": "hip-flexion",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "e66c3141825a802f18aa725682c1dda10555cb8ac91048228d0294144511c09a",
+            "bytes": 668329,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthro-lower-body-combined",
+      "title": "Lower-body upright-anthro control — combined 10% thigh-length, 20% posterior-depth and 20° hip-flexion inputs",
+      "description": "All other recipe fields remain fixed or unapplied in the lower-body upright-anthro control. Case parameters: thigh length ×1.10; posterior-depth control 0.20; bilateral hip flexion 20°.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "anthro-lower-body-combined-cage-side",
+          "title": "cage — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-combined/anthro-lower-body-combined-cage-side.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-side",
+            "case_id": "anthro-lower-body-combined",
+            "context": "anthro-lower-body",
+            "case_kind": "combined",
+            "artifact_kind": "cage",
+            "view": "side",
+            "sha256": "54b56b05c0690f7ba428b2111253827c95922a7edbe9d3a82b3424792bebbae0",
+            "bytes": 658466,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-combined-cage-rear",
+          "title": "cage — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-combined/anthro-lower-body-combined-cage-rear.png",
+          "description": "Smooth unsubdivided cage.",
+          "metadata": {
+            "comparison_key": "cage-rear",
+            "case_id": "anthro-lower-body-combined",
+            "context": "anthro-lower-body",
+            "case_kind": "combined",
+            "artifact_kind": "cage",
+            "view": "rear",
+            "sha256": "01e74339ca27e13877e0bd3837d03711e510d350cc5945b3dbd0cf0a7a100b5e",
+            "bytes": 668632,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-combined-decoded-skin-side",
+          "title": "decoded skin — side",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-combined/anthro-lower-body-combined-decoded-skin-side.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-side",
+            "case_id": "anthro-lower-body-combined",
+            "context": "anthro-lower-body",
+            "case_kind": "combined",
+            "artifact_kind": "decoded-skin",
+            "view": "side",
+            "sha256": "c4381da52e2beb776fd643770acbe3f4781c4bf03045ef266fcbb785f8867eda",
+            "bytes": 658188,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        },
+        {
+          "id": "anthro-lower-body-combined-decoded-skin-rear",
+          "title": "decoded skin — rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-reference-envelope-trial-20261005/runs/run-001/anthro-lower-body-combined/anthro-lower-body-combined-decoded-skin-rear.png",
+          "description": "Decoded reference skin with captured level-one subdivision.",
+          "metadata": {
+            "comparison_key": "decoded-skin-rear",
+            "case_id": "anthro-lower-body-combined",
+            "context": "anthro-lower-body",
+            "case_kind": "combined",
+            "artifact_kind": "decoded-skin",
+            "view": "rear",
+            "sha256": "1971715d3de2da18228c89a64dfe55e6c7978a5f8ca9fa2895068c3bb1c837b8",
+            "bytes": 668151,
+            "width": 720,
+            "height": 960,
+            "failed_case_gates": [
+              "cage_zero_reversals_and_collapses"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

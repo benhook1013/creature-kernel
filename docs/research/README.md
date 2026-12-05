@@ -2,17 +2,35 @@
 
 Status: Active
 
-Creature Kernel contains graphics and physics questions that cannot be resolved
-credibly through architecture prose alone. This area owns open questions,
-hypotheses, references, and research context.
+This area owns open questions, hypotheses, references, and research context.
+Research and experiment results do not change product, specification, or
+architecture contracts automatically.
 
-## Documents
+## Current working direction
+
+- [Reference-informed body-construction direction](blender-construction-direction.md)
+  — Revision 2 is the single current experimental working hypothesis. It is
+  non-normative, with production adoption undecided. Geometry remains paused under
+  [Active runway](../project/status.md#active-runway).
+
+## Historical Blender direction and evidence
+
+- [Blender direction review 01](blender-construction-direction-review-01.md)
+  and [review 02](blender-construction-direction-review-02.md) — independent
+  critiques of Revision 1 only; neither reviews Revision 2.
+- [Blender trial plan](blender-construction-trial-plan.md) — historical
+  execution planning, inactive and not an operational procedure.
+- [Blender quality-ceiling assessment](blender-quality-ceiling-assessment.md)
+  — pre-run hypothesis and historical rationale; inactive.
+- [Body-construction path check](body-construction-path-check.md) — research
+  synthesis and experiment evidence; its old next-step recommendation is
+  superseded by the current direction and pause.
+- [Experiment workflow](../../experiments/README.md) — required owner for any
+  future experiment command or interpretation.
+
+## Other research documents
 
 - [Open questions](open-questions.md)
-- [Proposed direction: anatomy-driven creature generation using Blender](blender-construction-direction.md) — a review-ready, unaccepted direction hypothesis; no implementation or runway change is authorized.
-- [Blender direction review 01](blender-construction-direction-review-01.md) — independent Sol-high anatomical and generative feasibility critique of Revision 1.
-- [Blender direction review 02](blender-construction-direction-review-02.md) — independent Sol-high integration, scope, and tooling critique of Revision 1.
-- [Proposed Blender trial: parallel execution plan](blender-construction-trial-plan.md) — a bounded, unapproved execution plan responding to the two independent critiques; it does not resume the paused Main Worker or authorize the trial.
 - [First host runtime evaluation](first-host-runtime-evaluation.md) — the
   2026-08-25 official-source comparison of Godot 4.7.2, Unity 6.3 LTS, Unreal
   Engine 5.8, and Bevy 0.19, plus a 2026-09-04 follow-up covering the completed
@@ -41,29 +59,24 @@ hypotheses, references, and research context.
   boundaries, deterministic normalization and offline half-chord derivation,
   typed comparisons, claim identity/order, future adapter scale/tier probes,
   and error budgets; no results or evidence exist.
-- [Experiment workflow](../../experiments/README.md)
 
-## Authority rule
+## Authority and question lifecycle
 
-Research documents are intentionally non-normative. A paper, prototype, or
-experiment can support or challenge a proposal but does not change product,
-specification, or architecture contracts automatically.
-
-Research-question lifecycle is distinct from experiment lifecycle. Use the
-question labels above for questions; use the three experiment fields and
-constraints in the [experiment workflow](../../experiments/README.md) for
-registered runs. Do not use a question state such as `Answered for current
-scope` as an experiment outcome, or an experiment state as a question state.
-
-## Question lifecycle
+Research documents are non-normative. Experiments can support or challenge a
+hypothesis but do not change canonical contracts automatically. Research
+question lifecycle is distinct from experiment lifecycle: use question labels
+for questions and the three experiment fields and constraints in the
+[experiment workflow](../../experiments/README.md) for registered runs. Do not
+use a question state such as “Answered for current scope” as an experiment
+outcome, or an experiment state as a question state.
 
 Use:
 
-- `Open`: unresolved and relevant.
-- `Experiment planned`: a registered experiment targets the question.
-- `Partially answered`: evidence narrows the space without closing it.
-- `Answered for current scope`: sufficient for a bounded decision.
-- `Deferred`: not currently worth investigating.
-- `Invalidated`: the question relied on a rejected assumption.
+- **Open**: unresolved and relevant.
+- **Experiment planned**: a registered experiment targets the question.
+- **Partially answered**: evidence narrows the space without closing it.
+- **Answered for current scope**: sufficient for a bounded decision.
+- **Deferred**: not currently worth investigating.
+- **Invalidated**: the question relied on a rejected assumption.
 
 Closing a question should link the evidence and any resulting decision record.

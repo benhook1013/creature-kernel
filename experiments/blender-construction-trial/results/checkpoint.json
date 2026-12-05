@@ -1,0 +1,446 @@
+{
+  "status": "passed",
+  "artifact_root": "/home/ben/.cache/creature-kernel/blender-trial-20261004/final",
+  "checks": {
+    "anthro-combined_controls_match": true,
+    "anthro-combined_metrics_valid": true,
+    "anthro-fullness_controls_match": true,
+    "anthro-fullness_metrics_valid": true,
+    "anthro-length_controls_match": true,
+    "anthro-length_metrics_valid": true,
+    "anthro-width_controls_match": true,
+    "anthro-width_metrics_valid": true,
+    "anthro_combined_mesh_hash_changed": true,
+    "anthro_fullness_mesh_hash_changed": true,
+    "anthro_length_mesh_hash_changed": true,
+    "anthro_width_mesh_hash_changed": true,
+    "baseline-anthro_controls_match": true,
+    "baseline-anthro_metrics_valid": true,
+    "baseline-human_controls_match": true,
+    "baseline-human_metrics_valid": true,
+    "contact_sheets_created": true,
+    "human-combined_controls_match": true,
+    "human-combined_metrics_valid": true,
+    "human-fullness_controls_match": true,
+    "human-fullness_metrics_valid": true,
+    "human-length_controls_match": true,
+    "human-length_metrics_valid": true,
+    "human-width_controls_match": true,
+    "human-width_metrics_valid": true,
+    "human_combined_mesh_hash_changed": true,
+    "human_fullness_mesh_hash_changed": true,
+    "human_length_mesh_hash_changed": true,
+    "human_width_mesh_hash_changed": true,
+    "repeat-anthro_controls_match": true,
+    "repeat-anthro_metrics_valid": true,
+    "repeat-human_controls_match": true,
+    "repeat-human_metrics_valid": true,
+    "repeat_anthro_mesh_sha256_matches": true,
+    "repeat_human_mesh_sha256_matches": true
+  },
+  "thin_export_checks": {
+    "baseline-anthro": {
+      "bone_count": 20,
+      "bone_source_ids_complete": true,
+      "face_count": 11640,
+      "maximum_error_m": 3.584065984569722e-07,
+      "region_count": 19,
+      "runtime_physics_or_portability_claim": false,
+      "scope": "thin exported linear-blend-skinning arithmetic replay only",
+      "status": "passed",
+      "tolerance_m": 2e-06,
+      "vertex_count": 11642,
+      "vertex_region_mapping_complete": true,
+      "weights_finite_nonnegative_and_normalized": true
+    },
+    "baseline-human": {
+      "bone_count": 18,
+      "bone_source_ids_complete": true,
+      "face_count": 10850,
+      "maximum_error_m": 3.329528154038494e-07,
+      "region_count": 18,
+      "runtime_physics_or_portability_claim": false,
+      "scope": "thin exported linear-blend-skinning arithmetic replay only",
+      "status": "passed",
+      "tolerance_m": 2e-06,
+      "vertex_count": 10852,
+      "vertex_region_mapping_complete": true,
+      "weights_finite_nonnegative_and_normalized": true
+    }
+  },
+  "source_sha256": {
+    "experiments/blender-construction-trial/README.md": "9f7728bbf6bcfffb16d2af4961960c2c7391342f2bedd19f6afbcb1d439922d7",
+    "experiments/blender-construction-trial/inputs/variants.json": "92f1a8697c0c7322f411b5f5b30fbbee4111012a8c0bbbd2757d291ae576151d",
+    "experiments/blender-construction-trial/scripts/build.py": "dd94625cb09efc6471c21ca50013cd371a10b34b31e5b92e4e8f9d8c195f4f5e",
+    "experiments/blender-construction-trial/scripts/check_dependencies.py": "31fdf16fd2d35b43ffba8b4411beeb5c807489afa22a6a65f70b08b5543766b7",
+    "experiments/blender-construction-trial/scripts/check_export.py": "04ccb92d13dc2f7fc977854906b924fd6e07ecb187883dfab97d50c61a1f978a",
+    "experiments/blender-construction-trial/scripts/collect_evidence.py": "03251bd246b472331d2382768502914418eec6213a30af115a18b19ff30c13d1",
+    "experiments/blender-construction-trial/scripts/limbs.py": "889978512c91e9507e2c872f892fe3edfdca61ad01af9a6306ce1d0235715a9c",
+    "experiments/blender-construction-trial/scripts/recipe.py": "74a0c0c04312e2b202ddcbed8f8b40bef0bdffb093ecea8252a21594fe7e3e4a",
+    "experiments/blender-construction-trial/scripts/render_scene.py": "05c7e2cd3629dddd9e9c9843eb7f7648ae56ce0edc02562e4d5d6e4e4ef06eb9",
+    "experiments/blender-construction-trial/scripts/run_blender.sh": "c4f29d66004f2ecce84afb256ee0493ae99666ccb53861b86cc8e3f22303710c",
+    "experiments/blender-construction-trial/scripts/run_suite.py": "87e48159fdeb03b8a72b790d792326e39d953e0a601e60c6f3c117c5ca07a56c"
+  },
+  "sheets": {
+    "overlays": {
+      "bytes": 449631,
+      "file": "overlays.png",
+      "panels": [
+        {
+          "caption": "human rest-overlay",
+          "source": "baseline-human/rest-overlay.png"
+        },
+        {
+          "caption": "human pose-overlay",
+          "source": "baseline-human/pose-overlay.png"
+        },
+        {
+          "caption": "anthro rest-overlay",
+          "source": "baseline-anthro/rest-overlay.png"
+        },
+        {
+          "caption": "anthro pose-overlay",
+          "source": "baseline-anthro/pose-overlay.png"
+        }
+      ],
+      "pixel_content": "each source PNG is pasted unchanged without scaling or retouching",
+      "sha256": "ff3772b541dff6a86ebe9228801a58b468a6d3eb0b00b65c04b0e013ec6cb8e1",
+      "size": [
+        720,
+        1016
+      ]
+    },
+    "paired": {
+      "bytes": 702203,
+      "file": "paired.png",
+      "panels": [
+        {
+          "caption": "human rest-front",
+          "source": "baseline-human/rest-front.png"
+        },
+        {
+          "caption": "human rest-threequarter",
+          "source": "baseline-human/rest-threequarter.png"
+        },
+        {
+          "caption": "human pose-front",
+          "source": "baseline-human/pose-front.png"
+        },
+        {
+          "caption": "human pose-threequarter",
+          "source": "baseline-human/pose-threequarter.png"
+        },
+        {
+          "caption": "anthro rest-front",
+          "source": "baseline-anthro/rest-front.png"
+        },
+        {
+          "caption": "anthro rest-threequarter",
+          "source": "baseline-anthro/rest-threequarter.png"
+        },
+        {
+          "caption": "anthro pose-front",
+          "source": "baseline-anthro/pose-front.png"
+        },
+        {
+          "caption": "anthro pose-threequarter",
+          "source": "baseline-anthro/pose-threequarter.png"
+        }
+      ],
+      "pixel_content": "each source PNG is pasted unchanged without scaling or retouching",
+      "sha256": "8e7f7f0402c94260eebadcf9407e9b8f7c8bc7ee9258cb0f1601ddabdc270881",
+      "size": [
+        1440,
+        1016
+      ]
+    },
+    "variations": {
+      "bytes": 766424,
+      "file": "variations.png",
+      "panels": [
+        {
+          "caption": "human baseline",
+          "source": "baseline-human/rest-front.png"
+        },
+        {
+          "caption": "human width",
+          "source": "human-width/rest-front.png"
+        },
+        {
+          "caption": "human length",
+          "source": "human-length/rest-front.png"
+        },
+        {
+          "caption": "human fullness",
+          "source": "human-fullness/rest-front.png"
+        },
+        {
+          "caption": "human combined",
+          "source": "human-combined/rest-front.png"
+        },
+        {
+          "caption": "anthro baseline",
+          "source": "baseline-anthro/rest-front.png"
+        },
+        {
+          "caption": "anthro width",
+          "source": "anthro-width/rest-front.png"
+        },
+        {
+          "caption": "anthro length",
+          "source": "anthro-length/rest-front.png"
+        },
+        {
+          "caption": "anthro fullness",
+          "source": "anthro-fullness/rest-front.png"
+        },
+        {
+          "caption": "anthro combined",
+          "source": "anthro-combined/rest-front.png"
+        }
+      ],
+      "pixel_content": "each source PNG is pasted unchanged without scaling or retouching",
+      "sha256": "c04f3037faaba3a1f5303cfdd33c875dd2eaaf3033d6d7fb26ba71f5dd92c747",
+      "size": [
+        1800,
+        1016
+      ]
+    }
+  },
+  "probes": {
+    "anthro-probe-pelvic_rim.L": {
+      "context": "anthro",
+      "landmark": "pelvic_rim.L",
+      "controls_match_baseline": true,
+      "source_bones_unchanged": true,
+      "skin_mesh_changed": true,
+      "skin_mesh_sha256": "61a2d9541030d39b160b08052a0ba37452533927f8567e6ba9b2f332d81c1fcb"
+    },
+    "anthro-probe-shoulder.L": {
+      "context": "anthro",
+      "landmark": "shoulder.L",
+      "controls_match_baseline": true,
+      "source_bones_unchanged": true,
+      "skin_mesh_changed": true,
+      "skin_mesh_sha256": "77f80040f992cf24b6fc17a447984a0f1a31319e3307c938af038ef8616a1167"
+    },
+    "human-probe-pelvic_rim.L": {
+      "context": "human",
+      "landmark": "pelvic_rim.L",
+      "controls_match_baseline": true,
+      "source_bones_unchanged": true,
+      "skin_mesh_changed": true,
+      "skin_mesh_sha256": "56e00d64dc8cd490086ce96ca8163418f23fc46dfae5594053d450c71bbd2797"
+    },
+    "human-probe-shoulder.L": {
+      "context": "human",
+      "landmark": "shoulder.L",
+      "controls_match_baseline": true,
+      "source_bones_unchanged": true,
+      "skin_mesh_changed": true,
+      "skin_mesh_sha256": "86e5767d1f2c07e307e05e758f2d2dbcfaa42b55407e92c1a8659639df77339e"
+    }
+  },
+  "runs": {
+    "anthro-combined": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.15,
+        "length": 1.06,
+        "width": 0.9
+      },
+      "vertices": 13426,
+      "faces": 13424,
+      "components": [
+        13426
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "493047b9603b1fa90f888ee83af2f0b4e225f6dd731455f4af8ff770747ae69d"
+    },
+    "anthro-fullness": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.15,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 12916,
+      "faces": 12914,
+      "components": [
+        12916
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "7606e019784bae6f17389d622dfed32cfa3759fcdfb6b884390355ee23f08023"
+    },
+    "anthro-length": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.06,
+        "width": 1.0
+      },
+      "vertices": 12378,
+      "faces": 12376,
+      "components": [
+        12378
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "f5be35360cfc19fc73c005272f31c1601491cea0c687c9676542b86f355d5d26"
+    },
+    "anthro-width": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.1
+      },
+      "vertices": 11940,
+      "faces": 11938,
+      "components": [
+        11940
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "6bbca27987674b401b67c929888f04d72fd220c529c6c1fc8ee328526c4def68"
+    },
+    "baseline-anthro": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 11642,
+      "faces": 11640,
+      "components": [
+        11642
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "b9364134b2723840a47f1339f8a719de3d95735cf6735549e0d35e1346a2dc4e"
+    },
+    "baseline-human": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 10852,
+      "faces": 10850,
+      "components": [
+        10852
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "e27646b60a3035d7328f4d669bf93bdd17d50457b7e436ca213b40b37ad8ad43"
+    },
+    "human-combined": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.15,
+        "length": 1.06,
+        "width": 0.9
+      },
+      "vertices": 12516,
+      "faces": 12514,
+      "components": [
+        12516
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "925d89461de357e44f7685dae63270636ac26cc11fe03e827c2ea8d3300e434e"
+    },
+    "human-fullness": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.15,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 12024,
+      "faces": 12022,
+      "components": [
+        12024
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "96e82879e801d6e7d3ec60e4348ede0309a8f2430fa0e163612225a686aea9d6"
+    },
+    "human-length": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.06,
+        "width": 1.0
+      },
+      "vertices": 11528,
+      "faces": 11526,
+      "components": [
+        11528
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "56f52bf88f31c83c4db5d9d42d3ef541d260c92f7448a4890758d4dce2b9a225"
+    },
+    "human-width": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.1
+      },
+      "vertices": 11140,
+      "faces": 11138,
+      "components": [
+        11140
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "0d965b514d02366ae5c641afcfc28b7c2638141b5a65bd2bf1e1a07dc7167ef2"
+    },
+    "repeat-anthro": {
+      "context": "anthro",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 11642,
+      "faces": 11640,
+      "components": [
+        11642
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "b9364134b2723840a47f1339f8a719de3d95735cf6735549e0d35e1346a2dc4e"
+    },
+    "repeat-human": {
+      "context": "human",
+      "controls": {
+        "fullness": 1.0,
+        "length": 1.0,
+        "width": 1.0
+      },
+      "vertices": 10852,
+      "faces": 10850,
+      "components": [
+        10852
+      ],
+      "nonmanifold_edges": 0,
+      "mesh_sha256": "e27646b60a3035d7328f4d669bf93bdd17d50457b7e436ca213b40b37ad8ad43"
+    }
+  },
+  "suite_jobs": 16,
+  "suite_seconds": 153.8800050040045,
+  "suite_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

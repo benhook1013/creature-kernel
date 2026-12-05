@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "id": "semantic-rest-lower-body-run-002",
+  "title": "Semantic rest and lower-body correspondence · run-002",
+  "description": "WIP diagnostic pack: frozen human-neutral identity, one held-out lower-body correspondence control, the earlier Surface Deform anthro context, and support/proxy guide views. Root and Sol reject integrated adequacy while retaining scoped lower-leg transport evidence.",
+  "instructions": "Review four matching views within each surface group, then use the guide groups to locate the captured proxies and support sites. The earlier Surface Deform images use a different correspondence and target scope; this is not a controlled comparison of Gaussian versus built-in interpolation. Do not infer true anatomy, full anthro reproduction, tissue causality, collision freedom, or ground support from these images.",
+  "subject_context": {
+    "authored_summary": {
+      "text": "An external human body surface transported in two fixed cases. The held-out case applies only recipe hip/knee/ankle endpoint deltas and the declared foot stance while pelvis, chest and upper body remain fixed."
+    },
+    "provenance": {
+      "semantic_rest_source_manifest": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/source003/source-manifest.json",
+      "semantic_rest_source_manifest_sha256": "26961df8b67bcb20aacbc4e5fe84b03fbe8f5deaf34f4151207b90d7c6fb5837",
+      "semantic_rest_input_manifest": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/input003/input-manifest.json",
+      "semantic_rest_input_manifest_sha256": "a1c62af9ce803786dacc6ddf2aa5d84351fbdb540db80b63ff31ffe8767c7f69",
+      "semantic_rest_approval_digest": "ccbcef397953df6e6903acee9e46a3eed9b5ef4eccba9d03e90ccf405e3f6d2a",
+      "semantic_rest_run_receipt": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/run-receipt.json",
+      "semantic_rest_candidate_evidence": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/candidate-evidence.json",
+      "prior_surface_deform_source_manifest": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-source-002/source-manifest.json",
+      "prior_surface_deform_source_manifest_sha256": "42e449d7206c1a38980f683f26144d65cb7866855268c26055ddc68c22d18106",
+      "prior_surface_deform_input_manifest": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-inputs-001/manifest.json",
+      "prior_surface_deform_input_manifest_sha256": "d39adc46a1069b5a7d415be148b03cde462c7c741a3010f3f5e9b3479228be4f",
+      "prior_surface_deform_gallery_source": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-review-draft.json",
+      "prior_surface_deform_presentation": "presentation-001 smooth-shading replay of saved coordinates"
+    }
+  },
+  "groups": [
+    {
+      "id": "human-neutral-surface",
+      "title": "Human neutral · identity control",
+      "description": "The neutral candidate reproduces the fixed human reference surface; this is an identity/control view, not a morphology-quality claim.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-neutral-surface-front",
+          "title": "Human neutral · identity control · front",
+          "description": "The neutral candidate reproduces the fixed human reference surface; this is an identity/control view, not a morphology-quality claim.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "front",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-front",
+            "width": 720,
+            "height": 960,
+            "bytes": 677377,
+            "sha256": "232882b2c0c9160c1a27cbf591e35770bf88b3e6b121933a0148c31d806cc87d"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-surface-front.png"
+        },
+        {
+          "id": "human-neutral-surface-side",
+          "title": "Human neutral · identity control · side",
+          "description": "The neutral candidate reproduces the fixed human reference surface; this is an identity/control view, not a morphology-quality claim.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "side",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-side",
+            "width": 720,
+            "height": 960,
+            "bytes": 654564,
+            "sha256": "b4e292e2c7d7198efb9d8c2e49b79a9b2d3fb6b3fb84289383d80ad8e98d424c"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-surface-side.png"
+        },
+        {
+          "id": "human-neutral-surface-rear",
+          "title": "Human neutral · identity control · rear",
+          "description": "The neutral candidate reproduces the fixed human reference surface; this is an identity/control view, not a morphology-quality claim.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "rear",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-rear",
+            "width": 720,
+            "height": 960,
+            "bytes": 669128,
+            "sha256": "f2f6ef78d95d7ad0bf953ac46e6bb5531bac144716bec6bafe56ffd24b8b7be5"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-surface-rear.png"
+        },
+        {
+          "id": "human-neutral-surface-threequarter",
+          "title": "Human neutral · identity control · threequarter",
+          "description": "The neutral candidate reproduces the fixed human reference surface; this is an identity/control view, not a morphology-quality claim.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "threequarter",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-threequarter",
+            "width": 720,
+            "height": 960,
+            "bytes": 677048,
+            "sha256": "e13dda60d96072bcc9d54a60dc3e351859413326c9ec4cd63b4fa6d461d097ea"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-surface-threequarter.png"
+        }
+      ]
+    },
+    {
+      "id": "heldout-anthro-surface",
+      "title": "Held-out anthro · lower-body correspondence control",
+      "description": "Only hip, knee and ankle endpoint deltas plus the declared foot stance are transported. Pelvis, chest and upper body stay fixed; this is not a full anthro recipe or anatomy model.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "heldout-anthro-surface-front",
+          "title": "Held-out anthro · lower-body correspondence control · front",
+          "description": "Only hip, knee and ankle endpoint deltas plus the declared foot stance are transported. Pelvis, chest and upper body stay fixed; this is not a full anthro recipe or anatomy model.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "front",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-front",
+            "width": 720,
+            "height": 960,
+            "bytes": 679098,
+            "sha256": "3e9485fbdcc67aa3bb8926673d5c3060c8562f74a97c4d68dfcb193ee7ffdfbb"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-surface-front.png"
+        },
+        {
+          "id": "heldout-anthro-surface-side",
+          "title": "Held-out anthro · lower-body correspondence control · side",
+          "description": "Only hip, knee and ankle endpoint deltas plus the declared foot stance are transported. Pelvis, chest and upper body stay fixed; this is not a full anthro recipe or anatomy model.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "side",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-side",
+            "width": 720,
+            "height": 960,
+            "bytes": 657753,
+            "sha256": "fdb45d931da516d4cda5d6df594414b6c734ff8b7fdd108e4da8a3e350aaa227"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-surface-side.png"
+        },
+        {
+          "id": "heldout-anthro-surface-rear",
+          "title": "Held-out anthro · lower-body correspondence control · rear",
+          "description": "Only hip, knee and ankle endpoint deltas plus the declared foot stance are transported. Pelvis, chest and upper body stay fixed; this is not a full anthro recipe or anatomy model.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "rear",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-rear",
+            "width": 720,
+            "height": 960,
+            "bytes": 671271,
+            "sha256": "c6603dcc1c176b0967848541aedbe4ddb209a805253c6b15b17c9a3f1886838a"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-surface-rear.png"
+        },
+        {
+          "id": "heldout-anthro-surface-threequarter",
+          "title": "Held-out anthro · lower-body correspondence control · threequarter",
+          "description": "Only hip, knee and ankle endpoint deltas plus the declared foot stance are transported. Pelvis, chest and upper body stay fixed; this is not a full anthro recipe or anatomy model.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "threequarter",
+            "method": "semantic-rest common Gaussian field",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-threequarter",
+            "width": 720,
+            "height": 960,
+            "bytes": 682322,
+            "sha256": "fe837997116e06307509de2baf9b209d673c8012f9fe2067126d273a9eceebc7"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-surface-threequarter.png"
+        }
+      ]
+    },
+    {
+      "id": "prior-surface-deform-heldout-anthro",
+      "title": "Prior Surface Deform · held-out anthro",
+      "description": "Context from the earlier whole-surface comparator. The target scope and correspondence differ from this lower-body control, so these views do not isolate one interpolation method or establish comparative performance.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "prior-surface-deform-heldout-front",
+          "title": "Prior Surface Deform held-out anthro · front",
+          "description": "Earlier presentation-only smooth replay. This run used a different correspondence and recipe scope; visual context does not isolate the Gaussian field or establish a controlled method comparison.",
+          "metadata": {
+            "case_id": "heldout_anthro",
+            "view": "front",
+            "method": "Surface Deform; presentation-only smooth replay",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-front",
+            "width": 720,
+            "height": 960,
+            "bytes": 680980,
+            "sha256": "1ecc45c133283d9cca07db9941903c2e65dd369bee5ebce51ef223b76f8811e8"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-001/anthro/heldout_anthro/smooth-surface-deform-anthro-heldout_anthro-front.png"
+        },
+        {
+          "id": "prior-surface-deform-heldout-side",
+          "title": "Prior Surface Deform held-out anthro · side",
+          "description": "Earlier presentation-only smooth replay. This run used a different correspondence and recipe scope; visual context does not isolate the Gaussian field or establish a controlled method comparison.",
+          "metadata": {
+            "case_id": "heldout_anthro",
+            "view": "side",
+            "method": "Surface Deform; presentation-only smooth replay",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-side",
+            "width": 720,
+            "height": 960,
+            "bytes": 660489,
+            "sha256": "9d0cf4665257e1f06381dd87df14c3e483e886a4357221f9f2880ae5b8ed9cd2"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-001/anthro/heldout_anthro/smooth-surface-deform-anthro-heldout_anthro-side.png"
+        },
+        {
+          "id": "prior-surface-deform-heldout-rear",
+          "title": "Prior Surface Deform held-out anthro · rear",
+          "description": "Earlier presentation-only smooth replay. This run used a different correspondence and recipe scope; visual context does not isolate the Gaussian field or establish a controlled method comparison.",
+          "metadata": {
+            "case_id": "heldout_anthro",
+            "view": "rear",
+            "method": "Surface Deform; presentation-only smooth replay",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-rear",
+            "width": 720,
+            "height": 960,
+            "bytes": 672768,
+            "sha256": "c2c597138025511ad422f2acf07ce196de2bcd0a531899941566acb0135de9f4"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-001/anthro/heldout_anthro/smooth-surface-deform-anthro-heldout_anthro-rear.png"
+        },
+        {
+          "id": "prior-surface-deform-heldout-threequarter",
+          "title": "Prior Surface Deform held-out anthro · threequarter",
+          "description": "Earlier presentation-only smooth replay. This run used a different correspondence and recipe scope; visual context does not isolate the Gaussian field or establish a controlled method comparison.",
+          "metadata": {
+            "case_id": "heldout_anthro",
+            "view": "threequarter",
+            "method": "Surface Deform; presentation-only smooth replay",
+            "artifact_kind": "surface",
+            "comparison_key": "surface-threequarter",
+            "width": 720,
+            "height": 960,
+            "bytes": 684256,
+            "sha256": "1021fa9a772bad157a49fb45acea0b6e49944b4595c1b4881b64c64291a28824"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-surface-deform-control-20261005/presentation-001/anthro/heldout_anthro/smooth-surface-deform-anthro-heldout_anthro-threequarter.png"
+        }
+      ]
+    },
+    {
+      "id": "human-neutral-support-proxy-guide",
+      "title": "Human neutral support/proxy guide",
+      "description": "Guide-only view of the serialized support edges and raw PCHIP proxy geometry; the skin is omitted. These authored proxies are hypotheses, not observed anatomy or force support.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "human-neutral-support-proxy-front",
+          "title": "Human neutral support/proxy guide · front",
+          "description": "Guide-only view of the serialized support edges and raw PCHIP proxy geometry; the skin is omitted. These authored proxies are hypotheses, not observed anatomy or force support.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "front",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-front",
+            "width": 720,
+            "height": 960,
+            "bytes": 633589,
+            "sha256": "25296eda63e63e06f72ee21f76c457fe81ad0a2b7f0316fc97151d725b75421b"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-support-proxy-overlay-front.png"
+        },
+        {
+          "id": "human-neutral-support-proxy-side",
+          "title": "Human neutral support/proxy guide · side",
+          "description": "Guide-only view of the serialized support edges and raw PCHIP proxy geometry; the skin is omitted. These authored proxies are hypotheses, not observed anatomy or force support.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "side",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-side",
+            "width": 720,
+            "height": 960,
+            "bytes": 623894,
+            "sha256": "f8aa651318e77dd13f5d6717c728c84f12096f8145e23848fc77c40f4077e820"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-support-proxy-overlay-side.png"
+        },
+        {
+          "id": "human-neutral-support-proxy-rear",
+          "title": "Human neutral support/proxy guide · rear",
+          "description": "Guide-only view of the serialized support edges and raw PCHIP proxy geometry; the skin is omitted. These authored proxies are hypotheses, not observed anatomy or force support.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "rear",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-rear",
+            "width": 720,
+            "height": 960,
+            "bytes": 626901,
+            "sha256": "fe6a915710e5b9c527b8a6080523da3349f59ac33e559e2ca85d12faf8ac28ec"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-support-proxy-overlay-rear.png"
+        },
+        {
+          "id": "human-neutral-support-proxy-threequarter",
+          "title": "Human neutral support/proxy guide · threequarter",
+          "description": "Guide-only view of the serialized support edges and raw PCHIP proxy geometry; the skin is omitted. These authored proxies are hypotheses, not observed anatomy or force support.",
+          "metadata": {
+            "case_id": "human-neutral",
+            "view": "threequarter",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-threequarter",
+            "width": 720,
+            "height": 960,
+            "bytes": 632433,
+            "sha256": "a189aae470aa499e9efcb490b2ff2070dfe2174d91c6b18c6383dbfcdc282b22"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/human-neutral/human-neutral-support-proxy-overlay-threequarter.png"
+        }
+      ]
+    },
+    {
+      "id": "heldout-anthro-support-proxy-guide",
+      "title": "Held-out support/proxy guide",
+      "description": "Guide-only view of the same transported support/proxy arrays; the skin is omitted. It shows the declared lower-body transport context, not tissue-to-skin causality or complete anthro morphology.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "heldout-anthro-support-proxy-front",
+          "title": "Held-out support/proxy guide · front",
+          "description": "Guide-only view of the same transported support/proxy arrays; the skin is omitted. It shows the declared lower-body transport context, not tissue-to-skin causality or complete anthro morphology.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "front",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-front",
+            "width": 720,
+            "height": 960,
+            "bytes": 634049,
+            "sha256": "0130e7dbee26a633388b8ef15c0aa199ae1a8606fd1b2fec3f206e42d02ed664"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-support-proxy-overlay-front.png"
+        },
+        {
+          "id": "heldout-anthro-support-proxy-side",
+          "title": "Held-out support/proxy guide · side",
+          "description": "Guide-only view of the same transported support/proxy arrays; the skin is omitted. It shows the declared lower-body transport context, not tissue-to-skin causality or complete anthro morphology.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "side",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-side",
+            "width": 720,
+            "height": 960,
+            "bytes": 623562,
+            "sha256": "fab226f579b1165f5bceb9734a3af1dd83463fee41470bc637ec9322b9bfab82"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-support-proxy-overlay-side.png"
+        },
+        {
+          "id": "heldout-anthro-support-proxy-rear",
+          "title": "Held-out support/proxy guide · rear",
+          "description": "Guide-only view of the same transported support/proxy arrays; the skin is omitted. It shows the declared lower-body transport context, not tissue-to-skin causality or complete anthro morphology.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "rear",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-rear",
+            "width": 720,
+            "height": 960,
+            "bytes": 627510,
+            "sha256": "f826c11fa6261558705d767e9fda127bf62ce1cc07be01d959bf2a4e5842dbad"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-support-proxy-overlay-rear.png"
+        },
+        {
+          "id": "heldout-anthro-support-proxy-threequarter",
+          "title": "Held-out support/proxy guide · threequarter",
+          "description": "Guide-only view of the same transported support/proxy arrays; the skin is omitted. It shows the declared lower-body transport context, not tissue-to-skin causality or complete anthro morphology.",
+          "metadata": {
+            "case_id": "heldout-anthro",
+            "view": "threequarter",
+            "method": "captured support and raw proxy overlay",
+            "artifact_kind": "guide",
+            "comparison_key": "guide-threequarter",
+            "width": 720,
+            "height": 960,
+            "bytes": 633138,
+            "sha256": "ee6d5071fb974a5dbf5589a5b24bce0f73f7ccdc25f3a2112171a94b0425d270"
+          },
+          "source": "/home/ben/.cache/creature-kernel/blender-semantic-rest-trial-20261005/runs/run-002/heldout-anthro/heldout-anthro-support-proxy-overlay-threequarter.png"
+        }
+      ]
+    }
+  ]
+}

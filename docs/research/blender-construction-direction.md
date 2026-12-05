@@ -1,169 +1,110 @@
-# Proposed direction: anatomy-driven creature generation using Blender
+# Current experimental direction: reference-informed body construction
 
-Status: Proposed for critique
-Revision: 1
-Date: 2026-10-02
-Ben approval: Pending
+Status: Current experimental working hypothesis; production adoption undecided
+Revision: 2
+Date: 2026-10-05
 
-This document proposes a direction hypothesis for critique. It is not evidence,
-an adopted product or architecture contract, an implementation authorization,
-or authorization to resume or reorder any workstream. The Main Worker remains
-paused under Ben's instruction. This draft does not replace the named human
-checkpoint in the [Active runway](../project/status.md#active-runway).
+This document records one current research direction. It is not a product,
+specification, or architecture contract, and it does not authorize geometry
+work while the [Active runway](../project/status.md#active-runway) is paused.
+The [current handover](../project/current-handover.md) is a live pointer only.
 
-## User outcome and current gap
+## Intended outcome
 
-The intended outcome is hands-off generation of convincing human and upright
-anthropomorphic characters. Over time, they should approach the animation and
-scene quality of good independent character and animation artists, while
-retaining runtime-capable assets and meaningful body structure. Recognizable
-rough bodies are intermediate evidence, not the intended endpoint. Ordinary
-human anatomy matters as much as the anthropomorphic case. The near-term target is the two current
-contexts in the runway, not arbitrary anatomy and not a detailed wolf-specific
-mandate. These are quality goals, not measured or demonstrated results. See the
-[vision](../product/vision-and-scope.md) and [requirements](../product/requirements.md),
-especially CK-PROD-010, -012, -013, -020, -024, and -041.
+The long-term goal is hands-off generation of convincing ordinary human and
+upright anthropomorphic characters, with equal importance given to both
+contexts. The long-term aspiration is to approach the quality of good
+independent and hobby character-animation artists. Recognizable coarse bodies
+are intermediate results, not the endpoint. Each generated body should come
+from a reusable process rather than per-body manual repair. Assets should retain
+semantic body knowledge and a path to runtime use and higher-quality offline
+scenes; this research selects no engine or fidelity split.
 
-Current experiments contain useful source and binding work, and useful
-separation of thorax and abdomen responsibilities. They do not yet establish
-an accepted, complete anatomical construction system. Cage indices, topology,
-and formula constraints belong to experiments unless promoted through the
-appropriate owner; they are not the user outcome. Recent effort has also gone
-to integration and review. Demos do not establish quantitative speed,
-capability, or quality claims.
+A successful construction method must preserve meaningful body structure and
+make independent bulk, tissue, attachments, and skin responsibilities affect
+one another coherently. Head, hands, and species-specific detail may remain
+coarse during early evidence, but structural collapse or disconnected body
+parts cannot be deferred as a detail issue. These are goals, not demonstrated
+quality claims.
 
-## Proposed construction boundary
+## Current experimental hypothesis
 
-Creature Kernel would own the semantic meaning of source inputs: dimensions,
-frames, attachments, independently meaningful structural and soft-tissue
-responsibilities, lineage, repeatable controls, and checks against downstream
-consumers. Blender is proposed as an offline geometry, binding, and preview
-backend, driven by derived inputs through Python procedures, Geometry Nodes,
-modifiers, or a combination selected by evidence. Reusable procedures should
-let AI help design and refine the construction method; generating a new body
-should not require hand repair of that body. Blender would not be a required
-runtime or game engine, and using it would not supply anatomical knowledge by
-itself.
+Learn from credible authored or external reference form before generation.
+Compile reusable construction knowledge from it: a coarse structural envelope,
+attachments, and controls that can be evaluated for new human and upright
+anthropomorphic inputs. Generate skin from the evaluated envelope plus frozen
+local detail. The construction method should explain how structural changes
+carry attached tissue and how independent fullness or depth changes influence
+the resulting skin, without per-case artist or model repair.
 
-The boundary is logical, not a claim that a production graph already exists.
-Any prototype may use explicitly identified experimental records and mappings;
-it must not describe them as a canonical graph implementation. The proposed
-lineage is shared from source through skeleton and structural envelope, tissue
-and form, skin, and then binding and poses. The internal layers may use curves,
-envelopes, fields, or other representations. Each layer should have inspectable
-dependencies and an independent purpose; labels alone do not make layers
-meaningful, and the proposal does not require a full finite-element muscle
-simulator.
+Creature Kernel owns source meaning, semantic identity and construction lineage;
+Blender consumes derived experimental inputs for geometry, binding and preview.
+The route uses Blender as an offline experimental construction and inspection
+tool. It does not adopt an authored asset or template as the production body,
+select Blender as a required runtime, or decide the product's reference path.
+The proposed native-generation boundary remains in
+[vision and scope](../product/vision-and-scope.md) and
+[DR-0005](../decisions/DR-0005-initial-product-boundary-and-reference-workflow.md);
+this research does not alter it or reactivate a parked builder. Portability
+beyond the current offline setup is unproven.
 
-Use Blender to replace candidate custom geometry responsibilities when
-comparative evidence supports it. The test should exercise the construction
-method itself, rather than append Blender as another renderer to the old
-builder. There is no requirement to preserve legacy cage indices, geometry
-algorithms, or low-resolution constraints. Existing admitted numeric and
-identity contracts remain intact; Blender floating-point behaviour does not
-silently change specifications. Versioned experiment inputs, configuration,
-and mappings should be enough for this investigation; it does not call for a
-new universal schema.
+## Evidence and limits
 
-## First bounded prototype
+The reference-derived envelope study showed scoped construction evidence: its
+2,012-vertex cage carried coarse bulk, and independent depth affected decoded
+skin with fixed anchors. Under its frozen protocol, integrated adequacy was
+rejected; see the
+[reference-envelope run receipt](../../experiments/blender-reference-envelope-trial/results/run-001.md).
 
-One reusable construction method should feed both current human and
-anthropomorphic contexts. It should produce a simplified whole body with
-readable major masses and connected limbs. Head, hands, and feet may be
-simplified, but their treatment should be stated clearly. For each context,
-compare a baseline with a small predefined set of structural width, limb-length,
-and soft-tissue-fullness changes. Apply the same method without
-profile-specific surface repairs. Declared morphology parameters and reusable
-anatomy-specific modules may differ between the contexts; sharing a method
-does not require making their anatomy identical.
+The later whole-body envelope run compiled that reusable cage and upper-body
+chart, then completed ten human and upright-anthro cases with 48 images. It
+showed the candidate's failures as well as its retained coarse form. Four posed
+cases exceeded fixed neck-skin isolation by about 0.633–0.636 mm, and all five
+upright-anthro structural cases failed a local right-calf material-orientation
+check. Those checks do not prove continuous inversion. Root inspected selected
+native images; independent final image appraisal remains pending. The
+[whole-body run receipt](../../experiments/blender-whole-body-envelope-trial/results/run-001.md)
+owns exact measurements, gates, and provenance.
 
-Structural changes should move joints and attachments and update the surface
-coherently; fullness changes should preserve structural anchors. Check the
-actual joint and region mapping, plus restrained combined hip and shoulder
-poses. Inspect intermediate structural output separately from the final skin.
-Show the setup process and an automatic rerun from a pinned recipe. A person
-should not need to edit each body or invoke an LLM to reproduce it; AI use in
-design and development is allowed. State the supported range, and reject
-unsupported variation explicitly instead of reporting silent success. Record
-the changes, effort, and tool versions needed to understand the result; no new
-evidence platform is proposed.
+The envelope is a geometric bulk surrogate, not independently reconstructed
+anatomical tissue. The work has not demonstrated a complete anthropomorphic
+body model, muscle anatomy, physics, collision safety, a portable runtime
+boundary, or production quality. A fixed preview floor occludes part of some
+lengthened feet; no presentation rerender is authorized while paused.
 
-Compare against the existing baseline with matched framing and scale in neutral
-front, side, rear, and three-quarter views, at rest and in restrained poses.
-Assess silhouette, anatomy boundaries, joints, deformation, and shading or
-topology artifacts. Use a small, identified set of visual references to make
-the target concrete. Judge the form without lighting or material camouflage.
-Because the representation changes, earlier visual feedback is a reference,
-not inherited acceptance. Record whole-character appraisal and repeatability,
-usable rig, weights, and region outputs, and, if appropriate, one thin
-feasibility export to neutral conventional assets with a sidecar. Do not select
-a game engine or build a full export subsystem in this prototype. Select a
-small prototype scope and timebox before execution; do not let it become an
-open-ended single-region correction loop.
+## Conditional next steps
 
-## Decision criteria and alternatives
+After Ben resumes, Root chooses a fresh bounded step and time window within the
+recorded scope:
 
-The direction gains support if it produces a materially better integrated body
-at sustainable effort, demonstrates causal dependencies and repeatable
-variants, survives the selected pose checks, and leaves a plausible portable
-export boundary. Improvement over the rough baseline must also show a credible
-route to polished anatomy and deformation; the critique should flag any
-representation limit that would make that destination implausible. The first
-prototype need not achieve finished cinematic quality. A good render alone is
-insufficient, as are passing numbers without a convincing body. A hybrid result may retain useful current source and
-selected modules and replace only surface portions for which evidence supports
-replacement. Historical evidence remains available. If only per-body edits
-work, poses break, provenance or region mappings disappear, or variants are
-unreliable, revise or reject the direction rather than polish the demo
-indefinitely.
+1. Review the whole-body failures and remaining visual evidence.
+2. Decide whether to authorize a bounded shared attachment or construction
+   repair. Any repair applies to the common method, without per-case changes or
+   newly tuned thresholds.
+3. If that shared method is credible, test it on paired human and upright
+   anthropomorphic shape and pose cases using the same construction process.
+4. If those results support continuation, test experimental integration of
+   meaningful construction layers with Creature Kernel source inputs and gather
+   thin portability evidence. Bring Ben a decision-ready body-form and movement assessment before any product,
+   native-path, runtime, or quality promise is made.
 
-Procedural Blender construction is the recommended first test. An AI-authored
-template is an optional alternative only if it materially improves the result.
-Using a handcrafted base mesh would revisit the proposed native-generation
-rule in the [vision](../product/vision-and-scope.md); it requires Ben's explicit
-disposition and the relevant canonical changes. An external mesh must be
-identified as an authored input, not described as native generation. Detailed
-downstream simulation and the fidelity split between higher-quality offline
-output and live runtime remain deferred. This proposal does not claim that
-muscle, physics, or animation is nearly solved. It selects no extra library,
-engine, or plugin. Model choice remains provisional and should reflect the
-task; neither Astra nor Sol 6.1 nor an assumed Blender benchmark is evidence
-of performance.
+The current pause is not lifted by this sequence. Do not create a checkpoint
+after each batch, extend an expired timebox, or return to contour-only polish.
+Any execution must follow the applicable contributor workflow and experiment
+README. Model and role choices follow the existing delegation workflow; the
+resource default is one headless Blender process using two CPU threads.
 
-## Questions for critique
+## Relationship to prior critique
 
-- Can skeleton and tissue coupling reach the intended quality, and is the
-  proposed ownership boundary clear and small enough to implement?
-- Do the two contexts, variation set, and pose checks provide enough evidence
-  to judge the direction?
-- What portability, setup, licensing, backend-dependence, and compile-cost
-  trade-offs would Blender introduce, and are they acceptable?
-- Does the no-handcrafted-base-mesh-first rule help the end goal, or should it
-  change?
+The two linked independent reviews assessed Revision 1 only, at its recorded
+target. They recommended acceptance for a trial subject to scoped design and
+adoption findings. They did not review this Revision 2, execute Blender, or
+verify the resulting capabilities:
 
-The current workstreams for CI and decoder integration and PR #128 / upper work
-remain preserved; this proposal authorizes no sequencing change or resumption.
-It does not create a decision record. If the direction is later considered for
-adoption, first map affected product, specification, and architecture owners.
-The native-without-a-handcrafted-base-mesh-first rule remains in the proposed
-product material, and external-mesh mapping remains deferred under CK-PROD-041.
-A procedural Blender backend may fit those directions, but production
-adoption, portability, and any dependency lock-in require the relevant decision
-process and Ben's approval. See the [execution model](../architecture/execution-model.md#creature-compilation)
-and [decision-record process](../decisions/README.md).
+- [Revision 1 anatomical and generative feasibility review](blender-construction-direction-review-01.md)
+- [Revision 1 integration, scope, and tooling review](blender-construction-direction-review-02.md)
 
-Recommended adversarial level: **Double** — anatomical and generative quality
-feasibility; integration, scope, and tooling trade-offs.
-
-## Review record
-
-At Ben's explicit request, two fresh independent GPT-6.1 Sol reviewers at
-`high` assessed Revision 1 at commit
-`650ad756360a03a489edcb426cbeae723680e86d` on 2026-10-02:
-[anatomical and generative feasibility](blender-construction-direction-review-01.md)
-and [integration, scope, and tooling](blender-construction-direction-review-02.md).
-Both recommend **Accept-for-trial**, subject to their scoped trial-design and
-adoption findings. Neither executed Blender or verified model capabilities.
-This records completed critique, not Ben's acceptance or authorization to run
-the prototype. The reviewed proposal remains Revision 1; the Main Worker
-remains paused.
+The former [parallel trial plan](blender-construction-trial-plan.md) and
+[quality-ceiling assessment](blender-quality-ceiling-assessment.md) are
+historical planning evidence, not operative procedures. Current execution
+status belongs only to the [Active runway](../project/status.md#active-runway).

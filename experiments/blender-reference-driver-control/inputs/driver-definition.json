@@ -1,0 +1,126 @@
+{
+  "version": "reference-driver-control-01",
+  "status": "planned-control-not-production",
+  "window_nzdt": {"start": "2026-10-05T11:25:00+13:00", "end": "2026-10-05T14:25:00+13:00"},
+  "frozen_driver_root": "/home/ben/.cache/creature-kernel/blender-coupled-cover-20261005/coupled-cover-source-003",
+  "backend_paths_relative_to_frozen_root": {
+    "cover": "experiments/blender-coupled-cover-trial/scripts/coupled_body.py",
+    "anatomy": "experiments/blender-anatomical-mass-trial/scripts/anatomical_body.py",
+    "frame": "experiments/blender-authored-body-trial/scripts/integrate_body.py"
+  },
+  "recipes": {
+    "human": {"path": "reference-root/human/compiled/reference-recipe.json", "recipe_sha256": "29aacf9b238fde6cb1ff76fd4c83b7c2978a9f04c22178eb479d4c056ef22663"},
+    "anthro": {"path": "reference-root/anthro/compiled/reference-recipe.json", "recipe_sha256": "5d03797bb98d227c3970af5e205fe28c9973ba270fd889491ca038c990a0ef7c"}
+  },
+  "reference": {
+    "bundle": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/extracted/human_base_meshes_bundle.blend",
+    "bundle_sha256": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137",
+    "receipt": "/home/ben/.cache/creature-kernel/blender-human-reference-20261005/reference-base-001/inspection.json",
+    "object": "GEO-body_male_realistic",
+    "basis_vertices": 10582,
+    "polygons": 10590,
+    "rotation_degrees_xyz": [0.0, 0.0, 0.0],
+    "uniform_scale": 1.1242862846882857,
+    "translation_m": [0.00009043361790101777, 0.03848494919750881, 0.006237347499861154],
+    "source_modifiers": "disabled-unevaluated",
+    "shape_keys": "raw-basis-only",
+    "display_subdivision_level": 1
+  },
+  "baseline_driver_calibration": {
+    "uniform_scale": 1.0686164771846538,
+    "translation_m": [
+      0.0,
+      0.0,
+      -0.024578179023017916
+    ],
+    "rotation_degrees_xyz": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "proxy_radius_multiplier": 1.0,
+    "probe_composition": "multiply-probe-ratios-by-declared-baseline-calibration-never-overwrite",
+    "freeze": "one-declared-baseline-calibration-consumed-no-further-fit-mask-or-calibration-changes-after-corrected-baseline",
+    "calibration_evidence": {
+      "source": "baseline-run-003/blender-output/baseline-metrics.json",
+      "geometry_convention": "raw driver cage and normalized raw reference",
+      "driver_height_m": 1.7779999990016222,
+      "driver_floor_z_m": 0.023000000044703484,
+      "reference_height_m": 1.9000000953674316,
+      "reference_floor_z_m": 0.0,
+      "rule": "uniform scale = reference height / driver height; Z translation aligns raw mesh floors; X/Y translation and rotation remain zero",
+      "proxy_radius_multiplier_unchanged": true,
+      "enclosure_improvement_not_guaranteed": true
+    }
+  },
+  "correspondence": {
+    "driver_geometry": "generated-source-cage",
+    "triangulation": "fixed-one-corner-cyclic-rotation-then-fan-explicit-triples-reused",
+    "topology_transfer": "require-identical-indices-vertex-ids-face-ids-faces",
+    "ownership": {
+      "classifier": "nearest-baseline-recipe-scaffold-segment-closed-line-segment-distance-excluding-opposite-side-segments",
+      "side": "positive-X-L-negative-X-R-midline-abs-X-at-most-1e-6m",
+      "tie_break": "lexicographic-segment-id",
+      "baseline_mask_correction": "Once: permit adjacent trunk surfaces for upper-arm scaffold classes so torso flank points are not forced onto arm triangles; side exclusions retained; no forward refit.",
+      "allowed_regions_by_segment": {
+        "trunk_lower": ["abdomen", "pelvis", "thorax"],
+        "trunk_upper": ["thorax", "neck"],
+        "head": ["neck", "head_placeholder"],
+        "clavicle.{side}": ["thorax", "shoulder.{side}", "upper_arm.{side}"],
+        "upper_arm.{side}": ["shoulder.{side}", "upper_arm.{side}", "thorax", "abdomen"],
+        "forearm.{side}": ["upper_arm.{side}", "forearm.{side}", "hand_placeholder.{side}"],
+        "pelvic.{side}": ["pelvis", "hip.{side}", "thigh.{side}"],
+        "thigh.{side}": ["hip.{side}", "thigh.{side}", "knee.{side}"],
+        "calf.{side}": ["knee.{side}", "calf.{side}", "ankle.{side}", "foot_placeholder.{side}"]
+      },
+      "midline": "generic-trunk-head-classes-remain-eligible-if-pelvic-segment-wins-allow-both-pelvic-masks-no-opposite-arm-or-distal-leg",
+      "inspection": "frozen-ownership-colors-and-distance-summary-before-forward-execution"
+    },
+    "nearest": "allowed-region-triangles-only-once-at-human-neutral",
+    "frame": ["u=unit(b-a)", "n=unit(cross(b-a,c-a))", "v=cross(n,u)"],
+    "residual": "orthonormal-local-components-no-stretch",
+    "forward": "q_case+alpha*R_case*r_baseline",
+    "alphas": [0.0, 0.5, 1.0],
+    "degeneracy": "fail-no-fallback",
+    "zero_residual_label": "mapped-driver-points-with-reference-connectivity"
+  },
+  "glute_driver": {
+    "mass_ids": ["left_glute_main", "right_glute_main"],
+    "origins": ["sacrum", "posterior_ilium"],
+    "insertions": ["gluteal_tuberosity", "greater_trochanter"],
+    "pose_attachment": "frozen-authored-station-dependent-pelvis-femur-blend",
+    "nominal_volume_ratio_to_radius_multiplier": "sqrt(volume_ratio)-at-fixed-anchors",
+    "length_response": "existing-support-following-centerline-fixed-transverse-radii-unless-fullness-changes",
+    "volume_claim": "report-nominal-input-and-measured-closed-proxy-response-separately-no-conservation-claim",
+    "other_mass_fullness": 1.0,
+    "allowance_m": 0.006
+  },
+  "glute_enclosure": {
+    "cases": "baseline-and-every-forward-case",
+    "mass_ids": ["left_glute_main", "right_glute_main"],
+    "stations": [0.12, 0.25, 0.5, 0.75, 0.9],
+    "angles_degrees": [0, 45, 90, 135, 180, 225, 270, 315],
+    "samples": "actual-posed-material-boundary-law-shared-with-visible-masses",
+    "against": "full-residual-skin-evaluated-at-declared-display-subdivision",
+    "method": "static-three-ray-parity-with-edge-coincident-hit-ambiguity",
+    "report": ["inside", "outside", "ambiguous", "sample-coordinates"],
+    "baseline_failure": "after-one-declared-correction-record-any-remaining-exits-qualified-transport-only-never-silent-mass-shrink",
+    "limits": "finite-sampling-not-collision-proof-no-whole-tissue-compatibility-or-anatomical-fit-claim"
+  },
+  "cases": [
+    {"id": "neutral", "recipe": "human", "inputs": "coupled.default_inputs"},
+    {"id": "shoulder_span", "recipe": "human", "inputs": "coupled.default_inputs", "override": "frame.structure.shoulder_spread=0.05*baseline-distance(shoulder.L,shoulder.R)", "span_ratio": 1.1, "claim": "structural-only"},
+    {"id": "glute_volume", "recipe": "human", "inputs": "coupled.default_inputs", "override": {"mass.glute_main_fullness": 1.0954451150103321}, "nominal_volume_ratio": 1.2, "anchors": "unchanged"},
+    {"id": "hip_flexion", "recipe": "human", "inputs": "coupled.default_inputs", "override": {"frame.pose.side": "L", "frame.pose.hip_flexion": 20.0, "frame.pose.knee_flexion": 0.0}},
+    {"id": "heldout_anthro", "recipe": "anthro", "inputs": "coupled.default_inputs", "correspondence": "human-neutral-frozen-no-refit", "claim": "upright-proportion-transfer-not-animal-anatomy"}
+  ],
+  "execution": {
+    "launcher": "experiments/blender-construction-trial/scripts/run_blender.sh",
+    "blender": "/home/ben/.local/opt/blender-5.2.2-linux-x64/blender",
+    "cpu_threads": 2,
+    "simultaneous_processes": 1,
+    "cache_root": "/home/ben/.cache/creature-kernel/blender-reference-driver-control-20261005",
+    "maximum_post_matrix_correctness_refinements": 1,
+    "appearance_repairs_after_forward": false
+  }
+}

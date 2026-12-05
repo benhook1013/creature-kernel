@@ -4,6 +4,11 @@ Status: Proposed execution plan; Ben's approval and resume instruction pending
 Revision: 3
 Date: 2026-10-04
 
+> **Historical planning record — inactive.** This plan preserves its original
+> proposed execution design; its role, model, lane, and checkpoint instructions
+> are not operative. Current status belongs to the [Active runway](../project/status.md#active-runway)
+> and the [current experimental direction](blender-construction-direction.md).
+
 This plan turns the reviewed [Blender construction direction](blender-construction-direction.md)
 and its [anatomical review](blender-construction-direction-review-01.md) and
 [integration review](blender-construction-direction-review-02.md) into a

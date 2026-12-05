@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "id": "direct-surface-final-static-comparison",
+  "title": "Direct surface — final static comparison (candidates not retained)",
+  "description": "Five-group native-image evidence pack: frozen frame reference, all three source candidates and final candidate cage/landmarks. The experiment concluded no clear overall form gain; no selection is requested.",
+  "instructions": "Compare matching front, side, rear and three-quarter static-rest views. Candidate 001 used 540x720; candidates 002 and 003 and the frame reference used 720x960 with the same fixed world camera, clay, lights and samples. Cage/landmark views are diagnostics. This session records evidence only; no selection is requested.",
+  "groups": [
+    {
+      "id": "direct-final-frame",
+      "title": "Frozen frame reference",
+      "description": "Frozen corrected frame-envelope human reference, rendered with candidate 003 fixed world camera and neutral clay.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-final-frame-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-front.png",
+          "metadata": {
+            "candidate": "frame-reference",
+            "candidate_status": "frozen_frame_reference",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:frame",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "direct-final-frame-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-side.png",
+          "metadata": {
+            "candidate": "frame-reference",
+            "candidate_status": "frozen_frame_reference",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:frame",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "direct-final-frame-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-rear.png",
+          "metadata": {
+            "candidate": "frame-reference",
+            "candidate_status": "frozen_frame_reference",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:frame",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "direct-final-frame-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/frame-threequarter.png",
+          "metadata": {
+            "candidate": "frame-reference",
+            "candidate_status": "frozen_frame_reference",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:frame",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "direct-candidate-001",
+      "title": "Candidate 001 — initial cage (not retained)",
+      "description": "Candidate was not retained because overall form gain was not clear; mechanical image and mesh checks passed. Review is limited to this static authored human surface.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-candidate-001-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/blender-output/renders/candidate-front.png",
+          "metadata": {
+            "candidate": "candidate-001",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/check.json",
+            "comparison_key": "static-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-001",
+            "pose": "static_neutral_rest",
+            "resolution": "540x720",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-001/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "direct-candidate-001-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/blender-output/renders/candidate-side.png",
+          "metadata": {
+            "candidate": "candidate-001",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/check.json",
+            "comparison_key": "static-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-001",
+            "pose": "static_neutral_rest",
+            "resolution": "540x720",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-001/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "direct-candidate-001-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/blender-output/renders/candidate-rear.png",
+          "metadata": {
+            "candidate": "candidate-001",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/check.json",
+            "comparison_key": "static-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-001",
+            "pose": "static_neutral_rest",
+            "resolution": "540x720",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-001/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "direct-candidate-001-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/blender-output/renders/candidate-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-001",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-001/check.json",
+            "comparison_key": "static-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-001",
+            "pose": "static_neutral_rest",
+            "resolution": "540x720",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-001/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "direct-candidate-002",
+      "title": "Candidate 002 — intermediate torso rows (not retained)",
+      "description": "Candidate was not retained because overall form gain was not clear; mechanical image and mesh checks passed. Review is limited to this static authored human surface.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-candidate-002-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/blender-output/renders/candidate-front.png",
+          "metadata": {
+            "candidate": "candidate-002",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/check.json",
+            "comparison_key": "static-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-002",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-002/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "direct-candidate-002-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/blender-output/renders/candidate-side.png",
+          "metadata": {
+            "candidate": "candidate-002",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/check.json",
+            "comparison_key": "static-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-002",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-002/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "direct-candidate-002-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/blender-output/renders/candidate-rear.png",
+          "metadata": {
+            "candidate": "candidate-002",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/check.json",
+            "comparison_key": "static-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-002",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-002/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "direct-candidate-002-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/blender-output/renders/candidate-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-002",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-002/check.json",
+            "comparison_key": "static-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-002",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-002/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "direct-candidate-003",
+      "title": "Candidate 003 — final pelvis revision (not retained)",
+      "description": "Candidate was not retained because overall form gain was not clear; mechanical image and mesh checks passed. Review is limited to this static authored human surface.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-candidate-003-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:front",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-003",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "direct-candidate-003-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:side",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-003",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "direct-candidate-003-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:rear",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-003",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "direct-candidate-003-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/candidate-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:threequarter",
+            "context": "human",
+            "diagnostic": "native_view",
+            "method": "static-rest:candidate-003",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "direct-candidate-003-cage",
+      "title": "Candidate 003 — control cage and landmarks",
+      "description": "Native control-cage and named-landmark diagnostics for final candidate 003; not a separate evaluated surface.",
+      "selection_mode": "none",
+      "items": [
+        {
+          "id": "direct-candidate-003-cage-front",
+          "title": "Front",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/cage-landmarks-front.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:front",
+            "context": "human",
+            "diagnostic": "control_cage_and_landmarks",
+            "method": "static-rest:candidate-003-cage",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "front"
+          }
+        },
+        {
+          "id": "direct-candidate-003-cage-side",
+          "title": "Side",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/cage-landmarks-side.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:side",
+            "context": "human",
+            "diagnostic": "control_cage_and_landmarks",
+            "method": "static-rest:candidate-003-cage",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "side"
+          }
+        },
+        {
+          "id": "direct-candidate-003-cage-rear",
+          "title": "Rear",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/cage-landmarks-rear.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:rear",
+            "context": "human",
+            "diagnostic": "control_cage_and_landmarks",
+            "method": "static-rest:candidate-003-cage",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "rear"
+          }
+        },
+        {
+          "id": "direct-candidate-003-cage-threequarter",
+          "title": "Three-quarter",
+          "source": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/blender-output/renders/cage-landmarks-threequarter.png",
+          "metadata": {
+            "candidate": "candidate-003",
+            "candidate_status": "not_retained_no_clear_overall_form_gain_mechanical_checks_passed",
+            "checks_receipt": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/candidate-003/check.json",
+            "comparison_key": "static-rest:threequarter",
+            "context": "human",
+            "diagnostic": "control_cage_and_landmarks",
+            "method": "static-rest:candidate-003-cage",
+            "pose": "static_neutral_rest",
+            "resolution": "720x960",
+            "source_snapshot_manifest": "/home/ben/.cache/creature-kernel/blender-direct-surface-20261005/direct-surface-source-003/source-capture-manifest.sha256",
+            "view": "threequarter"
+          }
+        }
+      ]
+    }
+  ]
+}
